@@ -1,0 +1,18 @@
+{
+  "time": 1796096080.1977692,
+  "files": {
+    "blind": "231e59958d27f72c905ec6861838d19b584ad5f78f017f72bbaed3039a9e3951",
+    "cross1": "83c473d46e308aa6a8d10aaf9dc0fb46cd5525419c4afa1e4e73fd543bd1852c",
+    "cross2": "7de8a82e5193cd7ce95a8208b3b8247deefc1d512725ce1de7e0449e7af875e0"
+  },
+  "archives": {
+    "THERMAL_EQUILIBRIUM_FNO_V1": [
+      "ebe833dde04621ae126b78b0892500e4c855d3c5e4d557e605a52a34c7148eb5",
+      42
+    ],
+    "THERMAL_EQUILIBRIUM_FNO_V2": [
+      "cbecaaf7d8b36560afea85de13080c2a62b31e6825b34893c035c95734a049b7",
+      63
+    ]
+  }
+}

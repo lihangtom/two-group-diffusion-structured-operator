@@ -1,0 +1,722 @@
+[
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A0_full_0.pt",
+    "sha256": "49d6dd8605c644e3ac3ef57b46b65b1b3f266c5516bf5b1c000c6ead7ed10279",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A0_full_1.pt",
+    "sha256": "de3b27a4a77407c7e9175ccbd8dffefb7efa754b0d053794f4d6d5cd428fc508",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A0_full_2.pt",
+    "sha256": "639b523dded1c82b090ae3a5a7a307a4ffc5072a5a83b59a47461ad8f9996cc6",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A1_no_face_0.pt",
+    "sha256": "4622d7682f826b56a93b9ca3e6e186ab577529b34237c2c43aad1f971478ef84",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A1_no_face_1.pt",
+    "sha256": "6b80370443a57e30cc27652db499a025bdc613f3a67966da668f6595f49fd935",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A1_no_face_2.pt",
+    "sha256": "43ed92b0690eeaaa81d03c1d92fc6cedf61ae77315e21ff1524fccd5547a0738",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_0.pt",
+    "sha256": "3d9e07097fbf21d0343e5c0bf53ef658c9fbf07d18bc4e9b663052d6d6e46408",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_1.pt",
+    "sha256": "e73da84fb13cc7074fb1c460138297a78d37b504d8422a4ffd17b8697b1242b9",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_2.pt",
+    "sha256": "62a51d72c76e23dc10da406f1b42ae5ad44e11a41e67bb313417cb8fec03e184",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_0.pt",
+    "sha256": "c667926731d83bd66de85b47c7ab393ff2b9fdf56fa9afee0572caeef8fb9f93",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_1.pt",
+    "sha256": "d01eea898c929b980aeb4814f7208bc80c8b523a8bc9b868f25574b6b6ffc6c7",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_2.pt",
+    "sha256": "076bf35fbc78396060656159fb07364b52480683a9094e0801c786ad4e1de67f",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A4_const_env_0.pt",
+    "sha256": "915bbb059ba6db5e50196e5d3cc2d1f4c475e3a64aea19250d03dcf406c05404",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A4_const_env_1.pt",
+    "sha256": "dcea286ee301987c4355a4126fe263c7176f0786b19cf90d561f685301efdf33",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/A4_const_env_2.pt",
+    "sha256": "483620bc8895e61d227a70e5b698f2e1c395f9a793c4a5372969aa3ab1171a15",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/b1_scores.npz",
+    "sha256": "49632b5bd6206978867abc56af75d9bd555b9d5bc6fd1ec199f4492e1cfb12bf",
+    "bytes": 6243638,
+    "carried_unchanged": true
+  },
+  {
+    "path": "JCP_BOOSTER_B1_B2_202612/blind_test.npz",
+    "sha256": "d6ce27fd333d1892ffca9619fd01bfc416f45dbd32cbd30012ec65376dd1d719",
+    "bytes": 56176924,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/M5_0.pt",
+    "sha256": "aa81a2b107b36287bee45187b160642b55319e8335738b62449d0f25c400db84",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/M5_1.pt",
+    "sha256": "96157d0cd41777dbfc13fd48d179d550e18e7da4b5e1f2ef329743a642f2ea02",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/M5_2.pt",
+    "sha256": "db57c4af85f4a7523e9a35c580a5b5e35d81cca66ff5505c0c8ab47d5023ed86",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/M5_24k_0.pt",
+    "sha256": "641e49d5fa76310ec2f6627f99224ac6ead7b910623a54f5e419b46f982d5be3",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/M5_24k_1.pt",
+    "sha256": "0f9da3940c376e19ff37ad5cdc674d9677f2f2cd7acb95b14557854baaa2c9e0",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/M5_24k_2.pt",
+    "sha256": "36ff8a663d7d5c31c0b1406a57d2aa84184e6af89fe5c2c0c0736a9f0187cde4",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/blind_test.npz",
+    "sha256": "4ae3fd52bd93bdd5cfe2ba449d420a99ac731a5a4d0b1d386f47b4cbafa2b07a",
+    "bytes": 56176924,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/canonical_scores.npz",
+    "sha256": "235cf401e0d85a9a265a3b90bbf38abc90af2943536b6a5c14e2669eb7233397",
+    "bytes": 8052,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/dev_features_0.npz",
+    "sha256": "2d4e5f66c53611fadb03b720c0044661143fa3a71d08a5dd1976d6fe7332efef",
+    "bytes": 152166,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/dev_features_1.npz",
+    "sha256": "5275a5b4d5fcebd5b689dbb7564802e6812c1e8de600293e49971f69792a743d",
+    "bytes": 152166,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/dev_features_2.npz",
+    "sha256": "62d4f8fdc266b5c2419345669458f9b9aa6e06c703a781c280fea08ce2a15431",
+    "bytes": 152166,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/fresh_scores.npz",
+    "sha256": "6298d18adf0e2f5de5d141a804a2539e0863cac2d076bf01a0bb76e34af0c076",
+    "bytes": 3772291,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/history_sign_scores.npz",
+    "sha256": "9e4ed225d13097583593c19f0afe29159b15a77be186b70b6250b49b0ff5e6fd",
+    "bytes": 4456080,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/history_vs_scores.npz",
+    "sha256": "6af44874393be4d0db893a3f5dededc1dc7832df55174f9d216bad3947a96c96",
+    "bytes": 3772257,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/residual_probe_0.npz",
+    "sha256": "c02a8365b41e5d34258377866f4d98def8cbb55e2e6b9fa16a96a254a430e9e7",
+    "bytes": 142902,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/residual_probe_1.npz",
+    "sha256": "6281efcc247763d604f651f110ab39cf4228d6cd877fd9c66305d6d6d831f6a8",
+    "bytes": 142902,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_OPTIMIZED_V5/residual_probe_2.npz",
+    "sha256": "5935031f80aa59866be7dac24ea0b01db378e0c2183ae0834ce3ac8dfd233b6f",
+    "bytes": 142902,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/S1_OrdPairUniform_0.pt",
+    "sha256": "8a5bff03b0378c7d1c9842244261a329dc21beb13518ae38725be6ea601f89f4",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/S1_OrdPairUniform_1.pt",
+    "sha256": "29d9b7b8574e77a1e019baec733510a8c0e662b4a25725b3448a784603b7159c",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/S1_OrdPairUniform_2.pt",
+    "sha256": "8192b1ab870b2313e4c267dc11688354c7e375e14d6567f4ecaf1d44a4fece00",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/S2_OrdWeakPairFocus_0.pt",
+    "sha256": "547d9fa412e408c9147044cb7bf725aec5feb601b5c519d3b57fe55331add412",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/S2_OrdWeakPairFocus_1.pt",
+    "sha256": "db8d35477b3e74c04828e35c987c61fa07250c38c0f7d1f366193977b505f4c3",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/S2_OrdWeakPairFocus_2.pt",
+    "sha256": "be1e7cd200dbd09c6584ba1c4d443b7e59daaad09a01daa917d12bd80daf7a6c",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/blind_test.npz",
+    "sha256": "e489178024ac92ac010f1dd74dc11ead33043184cd2d6b1477378158cc5b685f",
+    "bytes": 66390556,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/dev.npz",
+    "sha256": "61331e6c15ddb9f4019a32c5739cf3e6f1cb4e26d269d0c0173ef0e0b824344a",
+    "bytes": 51637532,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_0_0.npz",
+    "sha256": "1c02c0ec7dae0aa1e3bd665f4777c5eafcd88dd3967669d67b80f1aa2abf7e5b",
+    "bytes": 241789,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_0_1.npz",
+    "sha256": "801472826b72f099d3f368c4b27af74ddf3d8aa95fdf5adba70edc5d74cf7365",
+    "bytes": 245156,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_0_2.npz",
+    "sha256": "a84d585ec2fba3f71b5695cfa2a61ec40e33ab3c8fc62bda7667d5cf60ec524e",
+    "bytes": 245318,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_0_3.npz",
+    "sha256": "24b26710046c29b4f9e1891d301e0f33b27080a5e6c3ad7fef6b266c23b216df",
+    "bytes": 245416,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_0_4.npz",
+    "sha256": "945bc1a5e14085056fdf6fc95f73e547d16c34619ae960d898d1119969a101b6",
+    "bytes": 246263,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_0_5.npz",
+    "sha256": "746d92448f42e535db2879288502b8847ca0dc6143a874d3e03e29fdc0ecfe20",
+    "bytes": 245934,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_1_0.npz",
+    "sha256": "63b90d63bb3667e68957923711f9fad551ccf54d59da7d90ce09be34649f8aec",
+    "bytes": 242829,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_1_1.npz",
+    "sha256": "66a1f139597037e7c0d24f580578076639fe6d5e5cf2ad7f5f2407496a70e95e",
+    "bytes": 245637,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_1_2.npz",
+    "sha256": "24bd74899bc06783547b86cfd98cb89be8c6355f9ebffbac53ee44620b88284f",
+    "bytes": 245773,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_1_3.npz",
+    "sha256": "f5651ca418abb0b64b6fe3e9bf227f32f611bc2032d08bc978e7780cf6c8037d",
+    "bytes": 245797,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_1_4.npz",
+    "sha256": "32b2f81ffda06a526ec36619742102d3908a6e048a99ea91968c9e8ccdc9683f",
+    "bytes": 246008,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_1_5.npz",
+    "sha256": "1b2fdecf2e129c134b75a3eab62e6f4a9fc983a7b1f4cdefbfbf9c5467859bd9",
+    "bytes": 246261,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_2_0.npz",
+    "sha256": "ff674910643eb1deae8869dacbba6e8d360c292f484a3f63e924bce4cfc9d293",
+    "bytes": 242155,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_2_1.npz",
+    "sha256": "58cdff5d32173ab40fcc32d7f93ab981d80b4b20f9a58880e6687a46f19b5c81",
+    "bytes": 245441,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_2_2.npz",
+    "sha256": "dd016843cd5d22933a68cf3639a022cab9f88d65233ba98aa51c1726c976f54e",
+    "bytes": 245389,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_2_3.npz",
+    "sha256": "3e681ba2f426fa62efc792ac80289a3355eac4787f9016289d168287f73aa315",
+    "bytes": 245918,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_2_4.npz",
+    "sha256": "3e4377450f7b993e7e70cbc5ae43a8909156a5f03599375e2e683a39291dd27f",
+    "bytes": 245891,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/schedule_2_5.npz",
+    "sha256": "4913ed954545f0a5cd869df2f74bec8ed045db76d1b479bf24968d7088aead0e",
+    "bytes": 246082,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_SIGN_CLOSURE/train.npz",
+    "sha256": "d8936603bb26a636e315d30d812d55b4aa968957c02314c53b7b8226558d52c1",
+    "bytes": 340456348,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M0_VanillaFNO_0.pt",
+    "sha256": "e9ada044f2dc361611a11ee09a00020fa578717866ea0ba4d294c2f36c924e98",
+    "bytes": 2857034,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M0_VanillaFNO_1.pt",
+    "sha256": "4c2e5eceb8d148f58f457bf45a98cff62c8d9b77ec5a916b73e11ae1171c08dc",
+    "bytes": 2857034,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M0_VanillaFNO_2.pt",
+    "sha256": "e02d73ceee99d81f57495e236ce42632a0fb6728f88ef1f616447365e6f3bd14",
+    "bytes": 2857034,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M1_UFNO_0.pt",
+    "sha256": "c896ae18dbd7d242a612102fb586f660d3e8200a3b700a7590e47da31d242a8b",
+    "bytes": 2863125,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M1_UFNO_1.pt",
+    "sha256": "b9d80fdc6b693ada19ca01fc52bbe57fc09c87e7c5225f4947cc83f5a178e772",
+    "bytes": 2863125,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M1_UFNO_2.pt",
+    "sha256": "a6e1c0131844175d60c5127c06125827e9ed767a396934f6335d630a40355eb0",
+    "bytes": 2863125,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M2_NoPhase_Periodic_0.pt",
+    "sha256": "d4d814f051e43214005e84b2084fa173da008a29c0bb8fff879c67683170124a",
+    "bytes": 2955279,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M2_NoPhase_Periodic_1.pt",
+    "sha256": "915fbaaac45945837e9021d2c18fc180ee05ed730571d226de6cabeb373b9e58",
+    "bytes": 2955279,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M2_NoPhase_Periodic_2.pt",
+    "sha256": "fe5c2fd4629469a9a31ad4668c75549307f145713c9ac11c770bc4d8bdf454be",
+    "bytes": 2955279,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M3_NoHarmonic_NoZ2_0.pt",
+    "sha256": "68c96900195d9e55153646c51a8a268daa80953753b5e2f10e5e4d2cd3b29acb",
+    "bytes": 2877475,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M3_NoHarmonic_NoZ2_1.pt",
+    "sha256": "f8a9188f35870491f53110512a409e3ff1c50d9f6d481228b7a91004ba145b96",
+    "bytes": 2877475,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M3_NoHarmonic_NoZ2_2.pt",
+    "sha256": "35b495369ba64fd251641d6831824b65a765e7be9325478618b318664d302802",
+    "bytes": 2877475,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M4_FullNewOp_0.pt",
+    "sha256": "a769af4fff312dc93522c512d0d308ca8f3f690d3a5940d80638584cb8d41f53",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M4_FullNewOp_1.pt",
+    "sha256": "27934393c7386557ab876b1366c3ae68a15bcc4ced9802cb48dca1c774daa767",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/M4_FullNewOp_2.pt",
+    "sha256": "a9e576c27351f067c9f15ed24ac146ea474d06471f7e070a53bcc417c2b11c1c",
+    "bytes": 2945379,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/assets.npz",
+    "sha256": "c9eae3ba446d1f705ac316f896a5345600a482dc587c1a4e9bfe42b99cab2a78",
+    "bytes": 16214,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/blind_test.npz",
+    "sha256": "d9f2366ee5aa6dd5cd2edd819a52e280421fd794a1ac65bac349ed9a595f19f2",
+    "bytes": 56176924,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/blind_test_scores.npz",
+    "sha256": "d1dd42fdc0fd3d2dd3cbf7897cdd4332d6821d8fd0baa1a4165b669a6a6de64a",
+    "bytes": 5667215,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/canonical.npz",
+    "sha256": "0a47a12e3ca568174d2cc8f15068f52b646417024c172a7ffcf53272e7e7230d",
+    "bytes": 37408,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/historical_scores.npz",
+    "sha256": "28aca0b28d1edf4d142f76682afd7a563fe6115629af84f6cb3cf1813c516210",
+    "bytes": 6694052,
+    "carried_unchanged": true
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/idx_0.npy",
+    "sha256": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c",
+    "bytes": 1920128,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/idx_1.npy",
+    "sha256": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925",
+    "bytes": 1920128,
+    "carried_unchanged": false
+  },
+  {
+    "path": "NRMO_EQ34_VS_STANDARD_FNO/idx_2.npy",
+    "sha256": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d",
+    "bytes": 1920128,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/V3_0_24000.pt",
+    "sha256": "80b6e72fba09ac0018ef77d1f1cd08aa852cf1f5f6961032860705bade480c69",
+    "bytes": 1989808,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/V3_0_6000.pt",
+    "sha256": "328ad34494d6469eed63304d0c6f0b14b01cec7676d37ae5f922c81cc61ecd81",
+    "bytes": 1989643,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/V3_1_24000.pt",
+    "sha256": "47e8dcdb3fe513a149c1a489313087023b7e56fec6eca79c795aba2e74bec35b",
+    "bytes": 1989808,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/V3_1_6000.pt",
+    "sha256": "c5bde3439de37e7ed47d920a576a5f713eaa23c782b8140fee4b8db685345d4d",
+    "bytes": 1989643,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/V3_2_24000.pt",
+    "sha256": "3973688699659e2580c87f494658dbf2604c8a932577a0c02533a34edc7e8b8e",
+    "bytes": 1989808,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/V3_2_6000.pt",
+    "sha256": "30d2d54df33c298d7920b8f1ca48c204c8e2680a70b751a1df46af8fedfb0f0a",
+    "bytes": 1989643,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_in.npz",
+    "sha256": "d4f73a1531fb69278330e721a91785456284e01ad67df630769988b1ffb7374b",
+    "bytes": 649826,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_ref.npz",
+    "sha256": "1e795e90a2b40c5acdbeba865bab910c3d1e2baf44c26a07d1270a94a60c4c5f",
+    "bytes": 8407340,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/dev_in.npz",
+    "sha256": "d24bab32aaff9b79bf6513ee31f925003f19aff20e82206658101ef3f483cd3f",
+    "bytes": 459682,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/dev_ref.npz",
+    "sha256": "27972ec7923adeee2ee3b690b7e5fa74d5c010d4d4b860297d42ad7ae3d15448",
+    "bytes": 5935020,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/mean.npy",
+    "sha256": "b1d80245d1bffe39c14b5f451b44b6e991d9acc23132bd29b7c4a6075682cbb5",
+    "bytes": 61824,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/pod.npz",
+    "sha256": "b3174001cf4f60e0de9d658acc6baf1086875cfa78a5b01ef3e773e3a5aefe3b",
+    "bytes": 5923072,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/train_in.npz",
+    "sha256": "43be72ba84d9cd9f6a86795c73bfd432ca69cf8920480f6587426ff79e977334",
+    "bytes": 24696578,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V3/train_ref.npz",
+    "sha256": "895b51915571eb9cfa0b300e12c14cf5804b9c5b73b5bcdde80391c315610372",
+    "bytes": 323628140,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F0_0_24000.pt",
+    "sha256": "7556be1c0a2c67d30dc0c9ef21560f204629156eed4b728bb6c4e3777e2b69a4",
+    "bytes": 1688565,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F0_1_24000.pt",
+    "sha256": "5e86741a6050a08b208915180b10d80f449bd72cf7249fa24f780492a254d5fc",
+    "bytes": 1688565,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F0_2_24000.pt",
+    "sha256": "2e7322e9e0988c163c27e26a62c16e134dfd8192ebad588d18385352f143c0b0",
+    "bytes": 1688565,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F1_0_24000.pt",
+    "sha256": "783afaebff07624d98c52bbcb9416f56836483af6ab1c12ae02747bf52249335",
+    "bytes": 1716944,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F1_1_24000.pt",
+    "sha256": "a608de7176dd5df058fa9cbff9ec8dba8277ed17a741cefeb49fd5493d7b1e67",
+    "bytes": 1716944,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F1_2_24000.pt",
+    "sha256": "e58de3796a266c43aa5492ef62abedbec1cbecdd1668a95791b8819156538111",
+    "bytes": 1716944,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F2_0_24000.pt",
+    "sha256": "5302f28377e5726635397bfd2427edec65967e7852c94c4b146e6c5b82ad8bbf",
+    "bytes": 1904791,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F2_1_24000.pt",
+    "sha256": "171a3f44eed7e5ec4cd0865fcfc226f860e9b15febd931ffadfbd87cb07a8376",
+    "bytes": 1904791,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/F2_2_24000.pt",
+    "sha256": "8ae263c167361f22c115d5b68486737a0f4204383c4ec1104d6cb144930b0a3e",
+    "bytes": 1904791,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/Replay_0_24000.pt",
+    "sha256": "4336d598e0b0e6266b3b7c6ac3805369d611caffe9af270d1d4233b64e1e29a9",
+    "bytes": 1990468,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/Replay_0_6000.pt",
+    "sha256": "35af9ca109d123c11b9302ccfb095c1df7b6f8ee048119a8b26e220c9dba0206",
+    "bytes": 1990303,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/Replay_1_24000.pt",
+    "sha256": "07feb1831baa8f8978fdc6fe1ecb9f156dcf698226918ba1320b157f05ce5072",
+    "bytes": 1990468,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/Replay_1_6000.pt",
+    "sha256": "801aed8738d42297e0d8730ea4de074700cd0adc69d46d1cd4b1901103d923b6",
+    "bytes": 1990303,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/Replay_2_24000.pt",
+    "sha256": "fe78c2af425253c551bae33b0314ce023a34a327e447533248e6a86402797d32",
+    "bytes": 1990468,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/Replay_2_6000.pt",
+    "sha256": "81a1eafaabec1a6f1aa6f92d9116c9db4e0ea76c4d58dd0b8359a59598dbae01",
+    "bytes": 1990303,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_in.npz",
+    "sha256": "078fa4aec5108aca9a7c602ebad0ad4a98161d2d58e738be59a769f821980231",
+    "bytes": 649826,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_ref.npz",
+    "sha256": "c2ab56de2658acff8093b0163de3baf751366f3484eb3cbb6e972394350a42fa",
+    "bytes": 8407340,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_in.npz",
+    "sha256": "10422fd6729f9bd45391179152017254cd37d7a910aa5516650ad3a1ea8482e4",
+    "bytes": 5802,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_ref.npz",
+    "sha256": "1f078a5a7787e94f55ed6b50e077c150f1f4c933d8195af62173534c70601faf",
+    "bytes": 63260,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_0.npy",
+    "sha256": "f144a56f882d6226ba921de3d757918489a68c21787f9bedaacd0799f8457584",
+    "bytes": 1920128,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_1.npy",
+    "sha256": "d1ba9baccac57e9426b565086e6d5a1daa8e20c10bb947634305e36b74ce31a3",
+    "bytes": 1920128,
+    "carried_unchanged": false
+  },
+  {
+    "path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_2.npy",
+    "sha256": "f4c11e2d45c7634043891be2a7f69c49e5db3759fac7245b69ebb7ee4227f920",
+    "bytes": 1920128,
+    "carried_unchanged": false
+  }
+]

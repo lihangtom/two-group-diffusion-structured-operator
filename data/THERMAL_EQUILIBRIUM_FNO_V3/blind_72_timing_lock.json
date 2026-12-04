@@ -1,0 +1,31 @@
+{
+  "pid": 12788,
+  "token": "76ed84651fcc4f578e371eef9b0c4039",
+  "begin": "2026-12-01T03:30:32.411684+00:00",
+  "timestamp": 1796095832.4116921,
+  "purpose": "blind_72",
+  "preflight": [
+    {
+      "gpu": 8,
+      "python_cpu": {},
+      "cpu": 1.2
+    },
+    {
+      "gpu": 1,
+      "python_cpu": {},
+      "cpu": 19.2
+    },
+    {
+      "gpu": 1,
+      "python_cpu": {},
+      "cpu": 1.3
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 5080, 595.97",
+  "postflight": {
+    "gpu": 3,
+    "python_cpu": {},
+    "cpu": 10.7
+  },
+  "end": "2026-12-01T03:31:18.666761+00:00"
+}

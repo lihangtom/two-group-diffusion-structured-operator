@@ -1,0 +1,50 @@
+{
+  "unit_fp64": {
+    "0": {
+      "absolute_equivariance": 8.326672684688674e-17,
+      "relative_equivariance": 5.710143015207712e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "1": {
+      "absolute_equivariance": 6.938893903907228e-17,
+      "relative_equivariance": 2.862100143671906e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "2": {
+      "absolute_equivariance": 1.1102230246251565e-16,
+      "relative_equivariance": 4.260556768604746e-16,
+      "relative_closure": 3.3306690738754696e-16
+    }
+  },
+  "parent": {
+    "NRMO_EQ34_ORDINARY_COVERAGE": {
+      "release": "e37b10ace8b4a791c0c94cb118e46e917c502f7b4cf4a4aa933e05312cf0d8cb",
+      "verified": 71
+    },
+    "NRMO_EQ34_THERMAL_CLOSURE": {
+      "release": "2ed02d028ec018d03748183cc857aa3a8b616d55de691719c94debc26c143c53",
+      "verified": 52
+    }
+  },
+  "source": {
+    "task.py": "4d78e5272480c6457305bde711dccf42aaaf4666d09e19deb587435f9e05f8ee",
+    "fit.py": "dbb67f7678068907e98738c804191a22e7a5fed4e68e3bf078e695849d40388c",
+    "common.py": "81fca780f785157acc8d759beb74cff60f66345510f3aef35190e014d687e5cd",
+    "data.py": "8b8fbd9b0a67bdc7ecaabd2b1c0f6b99e3eec0f5ab72db903aba831e8776f6a7"
+  },
+  "data": {
+    "train": "d8936603bb26a636e315d30d812d55b4aa968957c02314c53b7b8226558d52c1",
+    "dev": "61331e6c15ddb9f4019a32c5739cf3e6f1cb4e26d269d0c0173ef0e0b824344a"
+  },
+  "steps": 18000,
+  "stride": 3000,
+  "short_pilots": 750,
+  "coefs": [
+    0.00015,
+    0.00075,
+    0.003
+  ],
+  "pilot_selection": "seed0 only; fewest dev failed families then max numeric ratio then mean ratio, tie smaller weight. No pilot weights reused.",
+  "selection": "ordinary training center power mean<0.4 and worst<1.5 first, then dev missing gates, max numeric ratio, mean numeric ratio, earliest. Arm nomination across seeds: most eligible training seeds, then least failed dev gates and minimum maximum dev ratio. No blind-driven choice.",
+  "scoring": "Fresh blind once after weights+data binding. Mean field/power<1%, worst<5%; both k mean<25 and max<100 pcm; all defined paired opposite-fuel signs correct. Noise floor 1e-9 inherited. Historical checks separate. Weak Q25 frozen from train only; separately count absolute bins down to 1e-5."
+}

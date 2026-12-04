@@ -1,0 +1,53 @@
+{
+  "parent_release": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01",
+  "unit": {
+    "M0_VanillaFNO": {
+      "real_scalars": 684316,
+      "equivariance_float": 0.09537927806377411
+    },
+    "M1_UFNO": {
+      "real_scalars": 681572,
+      "equivariance_float": 0.061063993722200394
+    },
+    "M2_NoPhase_Periodic": {
+      "real_scalars": 673800,
+      "equivariance_float": 1.1821698772688127e-07
+    },
+    "M3_NoHarmonic_NoZ2": {
+      "real_scalars": 656724,
+      "equivariance_float": 0.07412187890880811
+    },
+    "M4_FullNewOp": {
+      "real_scalars": 673800,
+      "equivariance_float": 1.255506199403333e-07
+    }
+  },
+  "source": {
+    "model.py": "3137da453037bf2c8846b53c4b75c22da9274d26137cae0ec16d8a45a57cdaee",
+    "core.py": "0beadd46cd83f72242328b0d0d1b188a8caab05a1426ef525eda11d5ff9eacc9",
+    "train.py": "cdc597ef0c31a1586c179e2f85752920b5a495fdfc7d1e408b45613111f16551",
+    "config.py": "667f79c49b71e0c45c08f3da3e235a4b7e5e1638545434bfbddd78dc4d7cc499"
+  },
+  "train": "d8936603bb26a636e315d30d812d55b4aa968957c02314c53b7b8226558d52c1",
+  "dev": "61331e6c15ddb9f4019a32c5739cf3e6f1cb4e26d269d0c0173ef0e0b824344a",
+  "assets": "c9eae3ba446d1f705ac316f896a5345600a482dc587c1a4e9bfe42b99cab2a78",
+  "idx": {
+    "0": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c",
+    "1": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925",
+    "2": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+  },
+  "steps": 24000,
+  "span": 3000,
+  "seed": [
+    0,
+    1,
+    2
+  ],
+  "batch": 20,
+  "selection": "8 checkpoints, dev only; fewest failed families, then lowest worst normalized threshold ratio, then mean ratio; earliest tie. Strict gates per family: means flux/adjoint/power <1%, worst <5%; mean both k<25 pcm and worst<100; all defined opposite power signs correct. No training eligibility filter across dissimilar models.",
+  "training": "Identical from-scratch seed, AdamW fused, clip 8, weight decay 1e-4, cosine 1e-3 to 1.5e-5, 180-step warmup, no warm-start except separately named S1 reference. Same seed means same RNG seed and exact same samples, not identical tensors for different shapes. M2/M4 identical initial trainables. Input channel standardization M0/M1 train-only, global not spatial. S1 slots with uniform centers and pairs; no prior model used for replay.",
+  "comparisons": "Main five; M0/M1 versus M4 are complete method contrasts including supervision, features and template, NOT isolated architecture effects. M2 vs M4 spectral grid/extension bundle; M3 vs M4 joint harmonic+Z2+odd features plus rank adjustment. Equal stored real parameters within 3% and sample updates, not equal FLOPs or wall-clock.",
+  "inference": "Pure single pass; FP64 common readout. Extra mirrored pass for offline equivariance only. B1 timing CPU to CPU four fields+power+dual k; exclude mirror audit, include selected projection. Every timed variant evaluated independently.",
+  "statistics": "Paired resampling of mothers (all endpoints stay together), same mother draws for all matched seeds/arms, within-seed and seed-averaged contrasts. 10000 draws per family. Primary flux/adjoint/power means; additional faces, k and worst descriptive. Pointwise 95% percentile CIs, not simultaneous significance or population maxima. Seeds not treated as independent materials.",
+  "canonical": "ANL-7416 11-A2-1 Table 1 VENTURE 34x34 1.02924, extrapolated 1.02959; main field/pcm errors use our matching discrete reference."
+}

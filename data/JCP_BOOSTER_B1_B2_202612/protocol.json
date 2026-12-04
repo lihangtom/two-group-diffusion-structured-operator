@@ -1,0 +1,49 @@
+{
+  "parents": {
+    "NRMO_EQ34_VS_STANDARD_FNO": {
+      "n": 75,
+      "release": "0ac744d8d99dc51d559360fd9ccb6d72f0b2f74b6d5d0f1ac4c170e3fd7ada5b"
+    },
+    "NRMO_EQ34_SIGN_CLOSURE": {
+      "n": 69,
+      "release": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01"
+    },
+    "NRMO_EQ34_OPTIMIZED_V5": {
+      "n": 67,
+      "release": "6ea153f653c84885658f1401ffcb2165f3014c9c4581a88cec8f10cbc5d2ec0b"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V3": {
+      "n": 67,
+      "release": "9e51cb92240b6f9605ade653ccc47331175bff9601eaef92dba4514c839d21a9"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD": {
+      "n": 84,
+      "release": "7e346da06e58dc2a222e3166b492fd9c900eedb9c9ba2906b892b2c086c92a54"
+    },
+    "roadmap": "28a189009702b422b033a46b592a8f67a4af73e8a4e94508fca4cc44a93bcb84"
+  },
+  "arms": [
+    "A0_full",
+    "A1_no_face",
+    "A2_uniform_rms",
+    "A3_no_phys_loss",
+    "A4_const_env"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 24000,
+  "batch": 20,
+  "idx": {
+    "0": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c",
+    "1": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925",
+    "2": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+  },
+  "b1": "Exact VS worker, optimization and candidate schedule. Same dev lexicographic rank, independent blind after 15 locks. Drop-one effects conditional on remaining modules, not additive. 5000 paired mother bootstrap max-t over 4 x 3 x 5 family mean endpoints.",
+  "b2c": "CPU frozen fields; full 2x2x2 factorial with fixed adjoint, common source normalization, no reprojection after swaps. Include reciprocal-quotient power and signed loss terms.",
+  "b2a": "V5 blind: all 1584 states GPU/CPU batch throughput; family-balanced deterministic 144 cases for singleton, all methods same ids. Host to host, M5 seed 0 prespecified. Cold/warm strict forward and adjoint residual <1e-7, principal branch checked independently. No conditioning on speed.",
+  "b2b": "V4 136 states, same strict stopping checks, all starts. Fixed vs adapt-unrebased vs adapt-rebased vs coupled finite-difference Newton-GMRES. Counters and failures retained; no use of blind truth inside solves. Strict hot left field is for final frozen XS, not a coupled Jacobian adjoint.",
+  "panel_seed": 755194021
+}

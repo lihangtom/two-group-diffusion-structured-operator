@@ -1,0 +1,7 @@
+{
+  "draws": 10000,
+  "seed": 772813,
+  "primary_contrasts": 36,
+  "max_t_critical": 2.9963598620095335,
+  "unit": "mother; endpoints retained; seeds fixed and averaged, not independent observations; max statistic is observed-panel descriptive only"
+}

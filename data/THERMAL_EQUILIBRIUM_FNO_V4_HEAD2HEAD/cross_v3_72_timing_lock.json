@@ -1,0 +1,31 @@
+{
+  "pid": 31976,
+  "token": "22ddcfb1dac34f86b2cf5c077a21aade",
+  "begin": "2026-12-03T10:20:36.197605+00:00",
+  "timestamp": 1796293236.1976135,
+  "purpose": "cross_v3_72",
+  "preflight": [
+    {
+      "gpu": 1,
+      "python_cpu": {},
+      "cpu": 2.3
+    },
+    {
+      "gpu": 1,
+      "python_cpu": {},
+      "cpu": 12.6
+    },
+    {
+      "gpu": 1,
+      "python_cpu": {},
+      "cpu": 0.0
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 5080, 595.97",
+  "postflight": {
+    "gpu": 7,
+    "python_cpu": {},
+    "cpu": 9.2
+  },
+  "end": "2026-12-03T10:21:30.823188+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "raw_sha": {
+    "thermal": "d5eb1be9d4b8e1c3687a9bdacb7fd07775ba45a4d71d351453a03d93d4158b08",
+    "linear": "712ec67ce37d9fe7b18e2a74461a9cf89ed6fbbef7c2fdfb3e41c9cb7780a7c9"
+  },
+  "first_pass_sha": "dedacb84c7d8cc4ee0fe1e96aad68c21ab083793a2db9dd23bd750c80bb4571e",
+  "bulk_snapshot_median_ms": 5.00039997859858,
+  "bulk_snapshot_p95_ms": 6.243509985506535,
+  "pid_cpu_times": true,
+  "allowed_own_children": true,
+  "blas_threads": 1,
+  "pool": 4,
+  "reject": "External Python/scientific compute client >0.25 CPU core or any foreign process >1 core per sample. Background OS/display not claimed absent.",
+  "discarded": []
+}

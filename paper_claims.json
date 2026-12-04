@@ -1,0 +1,142 @@
+{
+  "gain0power": {
+    "value": "89.0",
+    "source": "NRMO_EQ34_VS_STANDARD_FNO/blind_summary.csv",
+    "rule": "100*(1-equal mean M4/M0_VanillaFNO), power_mean; nine family-seed cells"
+  },
+  "gain1power": {
+    "value": "86.7",
+    "source": "NRMO_EQ34_VS_STANDARD_FNO/blind_summary.csv",
+    "rule": "100*(1-equal mean M4/M1_UFNO), power_mean; nine family-seed cells"
+  },
+  "F3pw": {
+    "value": "0.373–0.380",
+    "source": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/m1_head2head_gates.csv",
+    "rule": "F3, blind overall; min-max seeds power_mean"
+  },
+  "F3stretch": {
+    "value": "12",
+    "source": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/m1_head2head_gates.csv",
+    "rule": "F3, sum stretch over 4 families and 3 seeds"
+  },
+  "nombal": {
+    "value": "156.35",
+    "source": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_iaea_hfp.csv",
+    "rule": "F3_2; kbal_worst"
+  },
+  "v5_m5gate": {
+    "value": "9",
+    "source": "NRMO_EQ34_OPTIMIZED_V5/blind_summary.csv",
+    "rule": "M5 sum strict, three families × three seeds"
+  },
+  "v5_m524gate": {
+    "value": "9",
+    "source": "NRMO_EQ34_OPTIMIZED_V5/blind_summary.csv",
+    "rule": "M5_24k sum strict, three families × three seeds"
+  },
+  "v5_m5graph": {
+    "value": "1.600",
+    "source": "NRMO_EQ34_OPTIMIZED_V5/cuda_graph_latency.csv",
+    "rule": "M5/graph median family-by-seed p50"
+  },
+  "v5_m5graphspeed": {
+    "value": "7.344",
+    "source": "NRMO_EQ34_OPTIMIZED_V5/cuda_graph_latency.csv",
+    "rule": "M5/graph median family-by-seed speedup_p50"
+  },
+  "v5_worst": {
+    "value": "3.530–3.859",
+    "source": "NRMO_EQ34_OPTIMIZED_V5/risk_coverage.csv",
+    "rule": "95% cohort rank retained maxima, range over seeds"
+  },
+  "bst_v5timed": {
+    "value": "208",
+    "source": "NRMO_EQ34_OPTIMIZED_V5/cuda_graph_latency.csv",
+    "rule": "number of observations per M5 graph family and seed cell"
+  },
+  "bst_loss": {
+    "value": "+0.097 [+0.079, +0.116]",
+    "source": "JCP_BOOSTER_B1_B2_202612/module_rank.csv",
+    "rule": "A3_no_phys_loss three-field increment and simultaneous interval"
+  },
+  "bst_face": {
+    "value": "+0.012 [+0.001, +0.023]",
+    "source": "JCP_BOOSTER_B1_B2_202612/module_rank.csv",
+    "rule": "A1_no_face three-field increment and simultaneous interval"
+  },
+  "bst_rms": {
+    "value": "+0.019 [+0.004, +0.034]",
+    "source": "JCP_BOOSTER_B1_B2_202612/module_rank.csv",
+    "rule": "A2_uniform_rms three-field increment and simultaneous interval"
+  },
+  "bst_env": {
+    "value": "+0.011 [-0.010, +0.032]",
+    "source": "JCP_BOOSTER_B1_B2_202612/module_rank.csv",
+    "rule": "A4_const_env three-field increment and simultaneous interval"
+  },
+  "bst_m5": {
+    "value": "1.697",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_linear_solvers.csv",
+    "rule": "M5 P50"
+  },
+  "bst_ordgain": {
+    "value": "1.21",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_linear_solvers.csv",
+    "rule": "paired strict aggregate: ordgain"
+  },
+  "bst_rqi": {
+    "value": "7.448",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_linear_solvers.csv",
+    "rule": "rqi_M5 P50"
+  },
+  "bst_rqiabs": {
+    "value": "7.45",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_linear_solvers.csv",
+    "rule": "rqi_M5 P50, abstract rounding"
+  },
+  "bst_j50": {
+    "value": "108.57–109.05",
+    "source": "JCP_BOOSTER_B1_B2_202612/thermal_solver_summary.csv",
+    "rule": "frozen thermal feedback panel, by initializer/algorithm: j50"
+  },
+  "bst_jpass": {
+    "value": "136/136",
+    "source": "JCP_BOOSTER_B1_B2_202612/thermal_solver_summary.csv",
+    "rule": "frozen thermal feedback panel, by initializer/algorithm: jpass"
+  },
+  "bst_jfactor": {
+    "value": "1.62–1.63",
+    "source": "JCP_BOOSTER_B1_B2_202612/thermal_solver_summary.csv",
+    "rule": "frozen thermal feedback panel, by initializer/algorithm: jfactor"
+  },
+  "bst_rebasegain": {
+    "value": "1.493–1.576",
+    "source": "JCP_BOOSTER_B1_B2_202612/rebase_paired.csv",
+    "rule": "F3 total time ratio"
+  },
+  "bst_nfrom": {
+    "value": "-156.352",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_nominal_decomposition.csv",
+    "rule": "F3 seed 2 manual hot/field swap: nfrom"
+  },
+  "bst_nto": {
+    "value": "-157.088",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_nominal_decomposition.csv",
+    "rule": "F3 seed 2 manual hot/field swap: nto"
+  },
+  "bst_nnon": {
+    "value": "-155.65",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_nominal_assembly_terms.csv",
+    "rule": "signed thermal absorption, fissile=False"
+  },
+  "bst_nr": {
+    "value": "-42.977",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_nominal_decomposition.csv",
+    "rule": "F3 seed 2 manual hot/field swap: nr"
+  },
+  "bst_ndual": {
+    "value": "-2.237",
+    "source": "JCP_BOOSTER_B1_B2_202612/b2_nominal_decomposition.csv",
+    "rule": "F3 seed 2 manual hot/field swap: ndual"
+  }
+}

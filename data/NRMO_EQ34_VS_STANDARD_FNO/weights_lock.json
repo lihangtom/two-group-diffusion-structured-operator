@@ -1,0 +1,288 @@
+{
+  "selected": {
+    "M0_VanillaFNO:0": {
+      "step": 12000,
+      "sha": "e9ada044f2dc361611a11ee09a00020fa578717866ea0ba4d294c2f36c924e98",
+      "rank": [
+        3,
+        16.95936485054772,
+        16.386422743500585
+      ],
+      "idx": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c"
+    },
+    "M1_UFNO:0": {
+      "step": 24000,
+      "sha": "c896ae18dbd7d242a612102fb586f660d3e8200a3b700a7590e47da31d242a8b",
+      "rank": [
+        3,
+        16.583129981815684,
+        9.782660288493268
+      ],
+      "idx": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c"
+    },
+    "M2_NoPhase_Periodic:0": {
+      "step": 24000,
+      "sha": "d4d814f051e43214005e84b2084fa173da008a29c0bb8fff879c67683170124a",
+      "rank": [
+        2,
+        1.3976022589676305,
+        1.0319256732900595
+      ],
+      "idx": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c"
+    },
+    "M3_NoHarmonic_NoZ2:0": {
+      "step": 21000,
+      "sha": "68c96900195d9e55153646c51a8a268daa80953753b5e2f10e5e4d2cd3b29acb",
+      "rank": [
+        2,
+        4.355055828466808,
+        2.111774708635402
+      ],
+      "idx": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c"
+    },
+    "M4_FullNewOp:0": {
+      "step": 24000,
+      "sha": "a769af4fff312dc93522c512d0d308ca8f3f690d3a5940d80638584cb8d41f53",
+      "rank": [
+        2,
+        1.0387895843944062,
+        0.8251740516189288
+      ],
+      "idx": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c"
+    },
+    "M0_VanillaFNO:1": {
+      "step": 21000,
+      "sha": "4c2e5eceb8d148f58f457bf45a98cff62c8d9b77ec5a916b73e11ae1171c08dc",
+      "rank": [
+        3,
+        13.100380870726706,
+        9.525237557904344
+      ],
+      "idx": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925"
+    },
+    "M1_UFNO:1": {
+      "step": 15000,
+      "sha": "b9d80fdc6b693ada19ca01fc52bbe57fc09c87e7c5225f4947cc83f5a178e772",
+      "rank": [
+        3,
+        16.654041316668845,
+        12.315923132523244
+      ],
+      "idx": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925"
+    },
+    "M2_NoPhase_Periodic:1": {
+      "step": 24000,
+      "sha": "915fbaaac45945837e9021d2c18fc180ee05ed730571d226de6cabeb373b9e58",
+      "rank": [
+        2,
+        1.4677078566852626,
+        1.0430300732603728
+      ],
+      "idx": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925"
+    },
+    "M3_NoHarmonic_NoZ2:1": {
+      "step": 21000,
+      "sha": "f8a9188f35870491f53110512a409e3ff1c50d9f6d481228b7a91004ba145b96",
+      "rank": [
+        2,
+        2.6849128846218595,
+        1.682164216328663
+      ],
+      "idx": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925"
+    },
+    "M4_FullNewOp:1": {
+      "step": 24000,
+      "sha": "27934393c7386557ab876b1366c3ae68a15bcc4ced9802cb48dca1c774daa767",
+      "rank": [
+        1,
+        0.8743358955697579,
+        0.7740794864925967
+      ],
+      "idx": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925"
+    },
+    "M0_VanillaFNO:2": {
+      "step": 21000,
+      "sha": "e02d73ceee99d81f57495e236ce42632a0fb6728f88ef1f616447365e6f3bd14",
+      "rank": [
+        3,
+        12.969700703251831,
+        10.980159577499693
+      ],
+      "idx": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+    },
+    "M1_UFNO:2": {
+      "step": 24000,
+      "sha": "a6e1c0131844175d60c5127c06125827e9ed767a396934f6335d630a40355eb0",
+      "rank": [
+        3,
+        9.862798122112206,
+        8.794541264886108
+      ],
+      "idx": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+    },
+    "M2_NoPhase_Periodic:2": {
+      "step": 24000,
+      "sha": "fe5c2fd4629469a9a31ad4668c75549307f145713c9ac11c770bc4d8bdf454be",
+      "rank": [
+        2,
+        1.312517277704728,
+        1.0087954713233904
+      ],
+      "idx": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+    },
+    "M3_NoHarmonic_NoZ2:2": {
+      "step": 24000,
+      "sha": "35b495369ba64fd251641d6831824b65a765e7be9325478618b318664d302802",
+      "rank": [
+        3,
+        4.4193521398949125,
+        2.369229548064454
+      ],
+      "idx": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+    },
+    "M4_FullNewOp:2": {
+      "step": 24000,
+      "sha": "a9e576c27351f067c9f15ed24ac146ea474d06471f7e070a53bcc417c2b11c1c",
+      "rank": [
+        2,
+        1.1136070040037647,
+        0.9311412649455537
+      ],
+      "idx": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+    }
+  },
+  "sha": {
+    "assets.npz": "c9eae3ba446d1f705ac316f896a5345600a482dc587c1a4e9bfe42b99cab2a78",
+    "blind_data.py": "5f2fddc3c6d468256d0342a9749b3ba0ccfc1e6a7f9b8ec7b865841a6def2a17",
+    "config.py": "667f79c49b71e0c45c08f3da3e235a4b7e5e1638545434bfbddd78dc4d7cc499",
+    "core.py": "0beadd46cd83f72242328b0d0d1b188a8caab05a1426ef525eda11d5ff9eacc9",
+    "evaluate.py": "91b600bca3b08c3388fd15170f6ae8bd41930743f7a127e2e8b52d838c24f96c",
+    "figures.py": "ff4f08e222fd9d6925cac38dc1dfbdbc859d6dc4b6850d9c8936e4834f1b7b28",
+    "finish.py": "d8f58e192175bcc021ac2e8b6b0e2c444248dcfbae4a6f7aadc796447e14f377",
+    "idx_0.npy": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c",
+    "idx_1.npy": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925",
+    "idx_2.npy": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d",
+    "M0_VanillaFNO_0.json": "a7468e641449101ca926dc0a36e699954998e0d6bc51427e1bd1520d862489f7",
+    "M0_VanillaFNO_0.pt": "e9ada044f2dc361611a11ee09a00020fa578717866ea0ba4d294c2f36c924e98",
+    "M0_VanillaFNO_1.json": "6a0574e99b21ca5608d649a5a71a9a75b090d93eb5b5a58a324d4292a302521f",
+    "M0_VanillaFNO_1.pt": "4c2e5eceb8d148f58f457bf45a98cff62c8d9b77ec5a916b73e11ae1171c08dc",
+    "M0_VanillaFNO_2.json": "678202a87ce0a363f25aef7490958433447ebd9f9e66ab4727e48fc2e6beaa94",
+    "M0_VanillaFNO_2.pt": "e02d73ceee99d81f57495e236ce42632a0fb6728f88ef1f616447365e6f3bd14",
+    "M1_UFNO_0.json": "eaa4bb2a57b938bb9c41ac1c3a8469b76e88e03aea1b3f9ba1ffe8b8a5283fab",
+    "M1_UFNO_0.pt": "c896ae18dbd7d242a612102fb586f660d3e8200a3b700a7590e47da31d242a8b",
+    "M1_UFNO_1.json": "560d092781fab7f75de2766d6c651bf41f7e9a3d9da946b98f5db9ba919148d0",
+    "M1_UFNO_1.pt": "b9d80fdc6b693ada19ca01fc52bbe57fc09c87e7c5225f4947cc83f5a178e772",
+    "M1_UFNO_2.json": "c7247b1ad4b8ed59e4465e5b26ee2c2451ba5a3e6dc9a2d44fa9971caaa27cbe",
+    "M1_UFNO_2.pt": "a6e1c0131844175d60c5127c06125827e9ed767a396934f6335d630a40355eb0",
+    "M2_NoPhase_Periodic_0.json": "8944a429bd600710d92809aeaef4f19117c1c5af9bf2b23dc4bd8514bcc6b720",
+    "M2_NoPhase_Periodic_0.pt": "d4d814f051e43214005e84b2084fa173da008a29c0bb8fff879c67683170124a",
+    "M2_NoPhase_Periodic_1.json": "3e4585093397d2fb972463e1d0591b9b66ddd6c6d3dd43561ea9c6789f473238",
+    "M2_NoPhase_Periodic_1.pt": "915fbaaac45945837e9021d2c18fc180ee05ed730571d226de6cabeb373b9e58",
+    "M2_NoPhase_Periodic_2.json": "e4807dab17e8cb7b62e6da9698ebdbbdf1ee55ffa7abc2fa1d48987da748832a",
+    "M2_NoPhase_Periodic_2.pt": "fe5c2fd4629469a9a31ad4668c75549307f145713c9ac11c770bc4d8bdf454be",
+    "M3_NoHarmonic_NoZ2_0.json": "6fc07949fc8f690e1014510f8b40e7b228992421287d9ea260d57fcf9f754b7b",
+    "M3_NoHarmonic_NoZ2_0.pt": "68c96900195d9e55153646c51a8a268daa80953753b5e2f10e5e4d2cd3b29acb",
+    "M3_NoHarmonic_NoZ2_1.json": "8896229d4ffa65c144324f1f8184708720937a83035154f09de6d6f6c1b83fd1",
+    "M3_NoHarmonic_NoZ2_1.pt": "f8a9188f35870491f53110512a409e3ff1c50d9f6d481228b7a91004ba145b96",
+    "M3_NoHarmonic_NoZ2_2.json": "c352f996e3bb14b743109b7a88ee9c9d7651e8e2386d90eb8c66746964482b04",
+    "M3_NoHarmonic_NoZ2_2.pt": "35b495369ba64fd251641d6831824b65a765e7be9325478618b318664d302802",
+    "M4_FullNewOp_0.json": "2e99482ddb7c10a1c348a0a053dbf5ddb98342def5b398aa66565336695f0ba9",
+    "M4_FullNewOp_0.pt": "a769af4fff312dc93522c512d0d308ca8f3f690d3a5940d80638584cb8d41f53",
+    "M4_FullNewOp_1.json": "60a4fbbaabaf29e539ce882008ff03bd22a287463c3a244d07eabc7babecf495",
+    "M4_FullNewOp_1.pt": "27934393c7386557ab876b1366c3ae68a15bcc4ced9802cb48dca1c774daa767",
+    "M4_FullNewOp_2.json": "74311f2d55c20bff70ce73a1f2229c35d4bed368bd6c42e54dcb531fd28549ec",
+    "M4_FullNewOp_2.pt": "a9e576c27351f067c9f15ed24ac146ea474d06471f7e070a53bcc417c2b11c1c",
+    "model.py": "3137da453037bf2c8846b53c4b75c22da9274d26137cae0ec16d8a45a57cdaee",
+    "physical_panel.py": "ebf2f7d623e32271f85d6b7946c1fae0fa2d0997e74d4bf8715162ee0d25e3c0",
+    "protocol.json": "d9697b53e8f1a29cc67c387b2b97e773a09b0ce0f854476d4bb6216a3d63ec95",
+    "README.md": "b0c85180aadcf1f93a7be27a482abd89f1ef6da13259cb4bc42d22acb728b549",
+    "report.py": "45d9b98898cc2e4bd2791d154452c7f1ee6006bd19d9d1f3c7bf693452ee4f21",
+    "timing.py": "03a215dfce95affb364b72802fc7ca02bd026c0882a27dc5d2b0eccff72c8c19",
+    "train.py": "cdc597ef0c31a1586c179e2f85752920b5a495fdfc7d1e408b45613111f16551",
+    "uncertainty.py": "9fd678d7fe30b1824c6bb1ec7c54f76a1fe31d5340d6bd4a90dc03b8a548a0b0",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\release.json": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\common.py": "81fca780f785157acc8d759beb74cff60f66345510f3aef35190e014d687e5cd",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\data.py": "8b8fbd9b0a67bdc7ecaabd2b1c0f6b99e3eec0f5ab72db903aba831e8776f6a7",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\evaluate.py": "77ae7c770db960f2d2c8f53a33327bf51d8991a84631ad228494f1cd212fb92f",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\finish.py": "9ee497575251395e606d709a2e1fccd8c8fb035aaf33197e96a77dc2d7ea5e6c",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\fit.py": "dbb67f7678068907e98738c804191a22e7a5fed4e68e3bf078e695849d40388c",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\report.py": "c3c5980442781d5341ecac6557bd8f9f8aaf29022caa4fce0c5df6434eab8917",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\runtime.py": "9bf931c42e597835efdad38241c42799b33fc7c0636cd9b4c340962249165ba2",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\task.py": "4d78e5272480c6457305bde711dccf42aaaf4666d09e19deb587435f9e05f8ee",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\timing.py": "1aab1d9290f4d8799528af8a2cd1f108d2a50d6c2ed019c6d4106915576c9ab6",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\attribution.py": "e752d8fffe82868ba52dadd73ea093e9083fee7201f510342af9bdc808feddf3",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\bench.py": "a25f68d0dae221b4b958deaff7f9d549daf19f609a53af169179e2d889d5c73a",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\checks.py": "af71b933a7711cfcb5459b5f777ec96bbbb032f3462a6c907c53fe1830407d4f",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\config.py": "f4f1b55fb3ea1e62a2f407fbc1b7dcf3985476b591f07eb23471c3a0a9049a00",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\data.py": "f68f9989e5e92db044deec624d90d039be5d1e3c4b9c850b11a96cc929d9ccc1",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\evaluate.py": "77a9eb03e12e5b3e37e9fee9bf8439e677f5f2adf4037a16a12a5499e743e9ec",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\finish.py": "9d0b6a78c70ea00e88f31d5ad85d44c3dbafeb044ee75fdcf5dbf010817d6e08",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\metrics.py": "faa8680a03c48204b9eb5c1b1da3a408caffe9d64e90917ae60ad239eda3a8ba",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\net.py": "80510406a241685992c8ee0276e03ab28ffe4ccf78e2a9ee9213802753c60272",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\pair_error.py": "2d4d392084c0c5a17080d6b998b15976df30367421c3e45bb2c8c452e8c64cc0",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\report.py": "c0a00c287ca02f360ca1dda368482e7bbd742e090a6a07aded1c40b432fab2a2",
+    "..\\NRMO_EQ34_THERMAL_CLOSURE\\train.py": "6acd156a2050e864ce62c8c890e5ad8131eda1676b3415f0f4b8f13b78f4385b",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\core.py": "ec857006846c83f53d085d1c6241eebb1caef1a1546d113f64edfe2fd4dce7b6",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\evaluation.py": "141da6b379989435254769919c28f3e9f69f09e889fb81b0035ac2b2ef62da28",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\finish.py": "184e24fcca4929b1f0662a9c33fccdb691f7150369a5177beab3b94b8ce18e4d",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\fitting.py": "511535c9a79f8c89a067677c8920c7fec1b8f23d464e28ce5875f987f19c402b",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\gpu.py": "826638f32e1dfd85c23662ed0c91753a90c511a27c776e6a50b7ddb092280917",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\quiet_queue.py": "d4894e6a301417908f97d9c87c0799fc4ed5b06624199f71f7fdbdd45f9214a9",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\report.py": "1a163b087c3c6d89f56565e89aeb84487a84b2020723969244b68ba04bad5ec5",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\samples.py": "cde8d2e487a9d442fb2da2f03bcd4d5148a9d785b8099544cbc4662f566e0d63",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\settings.py": "b107fc7b0253a8dca1542dc06c6ae77f76c45b205874c6117c96922c66118442",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\timing.py": "c7c2184e13acd54b1075c849253131968841e7d64cbe0a60deefd3218c6f2e93",
+    "..\\NRMO_EQ34_SHARED_FACE\\audit.py": "8913517ee8f94b9d45483c0e56bc23a39b4a9587b8649c76ed6937dc233084e1",
+    "..\\NRMO_EQ34_SHARED_FACE\\checks.py": "803d2e4ef2d87c1da2539669b39bfdeffd93541ebd33b32159b16c937d6efcc7",
+    "..\\NRMO_EQ34_SHARED_FACE\\config.py": "375206984e5b0d9e59cfe913e4aeb26e0cc7f07fb9b61712bdca00eb5a885969",
+    "..\\NRMO_EQ34_SHARED_FACE\\continuation.py": "cb613831420b01cb0deb00daca0030ec3714fca9a840051a48a0eff75d1307b1",
+    "..\\NRMO_EQ34_SHARED_FACE\\data.py": "7246141ab5dd7b0ca17c20841477fe491cc395fa3c19cad2dbafe6ff40b898f2",
+    "..\\NRMO_EQ34_SHARED_FACE\\evaluate.py": "93b622a8d2affbae0e9937d25798be86feef380cdf476c0c9f23bc9b6a636d54",
+    "..\\NRMO_EQ34_SHARED_FACE\\measure.py": "8180e1ab617a7af7f2c93d7e76cab3fc4252ab68135d1ab67b47ca7f094ae229",
+    "..\\NRMO_EQ34_SHARED_FACE\\net.py": "ed49df51645b8528debd1710f46cbe598e57e70973cb4b28f8e3c3dd5d757a16",
+    "..\\NRMO_EQ34_SHARED_FACE\\overview.py": "a91359bf8de01ff9ede8bd9505d8cd82bbddaaaae9a9d35a0114d7e923816e83",
+    "..\\NRMO_EQ34_SHARED_FACE\\plot.py": "49b68dddd04a28ad77d3b6613f82dc2dbfef9f965665f7d1c27868f5db7e0aba",
+    "..\\NRMO_EQ34_SHARED_FACE\\pod.py": "26b4ee1fb5549a3f3c1f52137f266aba9d85b8343cab94063a1c67096deb15ed",
+    "..\\NRMO_EQ34_SHARED_FACE\\predict.py": "42b920f3e7fe80d39ff6c97d53d5e5aa5e8aea2b7c4b22f2904cebdb5e9a392a",
+    "..\\NRMO_EQ34_SHARED_FACE\\score_locked.py": "387aa18605ff0e251a523498a999aabeb96876da867309a57db2990e7684d9ce",
+    "..\\NRMO_EQ34_SHARED_FACE\\tables.py": "04a1dc25728d56d755555efd1fcbd63145aa9b003f53cb9900372643d428c622",
+    "..\\NRMO_EQ34_SHARED_FACE\\tail.py": "67d6795c8f80f3fbca71b0c6d1311b3dcfc6edd0edb98a20c3043a139418cbd9",
+    "..\\NRMO_EQ34_SHARED_FACE\\train.py": "d79c4985df919315b065f02fb8e2ed54e4f7ef813fec557a2bbc9faafee106fc",
+    "..\\NRMO_EQ34_DIRECT\\assess.py": "e9095723d00e60073e524c371c6493552255d33f3277b6c59564ae9f4369c877",
+    "..\\NRMO_EQ34_DIRECT\\config.py": "6b52011338ef5bcf5340c572f270091395b55b1dcc49754616390df325372d1c",
+    "..\\NRMO_EQ34_DIRECT\\data.py": "968feca2a42a76b463f504dd83a9cf5985337655d970076e6807c5dcaeb6988a",
+    "..\\NRMO_EQ34_DIRECT\\diagnose_new.py": "ef73ccb90ce4d05bcc5837392bf17d40fe39b92e9249cd9905658b1b6dff0c7e",
+    "..\\NRMO_EQ34_DIRECT\\expand.py": "331dcfbc095725aabaa98237511bdb92015dafd5183bac11a5fd868c8e7efa71",
+    "..\\NRMO_EQ34_DIRECT\\net.py": "2ae28b98e6ad1a0da646d26a6ccaf86680eac8243f279d70a26582acd14e8d75",
+    "..\\NRMO_EQ34_DIRECT\\pod.py": "5b7ffb3aac2039b09cbd3a7138b49608c6f3e281f072db5304886cbb9b3a962a",
+    "..\\NRMO_EQ34_DIRECT\\posthoc.py": "ae0b2de65fbb3d2987d3afb1279f169f5d5ef46e1c6a3957bf01abc5047f4e01",
+    "..\\NRMO_EQ34_DIRECT\\precision.py": "1411e5ac7275b402f9740205ffe37af4a93e159f116ee15a8491732437815c16",
+    "..\\NRMO_EQ34_DIRECT\\spatial.py": "a289712f1939a1d7d8139ee5bd22fecc64d85b2b348c4d050e3d02239468e32a",
+    "..\\NRMO_EQ34_DIRECT\\tables.py": "a2a8d9bc6de40a1f2903c690aefe61f49ca7b8cbe9ee6b27005fe780805fb0d6",
+    "..\\NRMO_EQ34_DIRECT\\train.py": "6738a876e9697e93fecdee802f11e1976f85237b935b5ac1d7b944cb10d1b345",
+    "..\\NRMO_EQ34_DIRECT\\verify_release.py": "01d33cca9dc407f713f96360c692224bab8a621d9170a6975eb6d125809bd414",
+    "..\\DATA_FREE_IAEA_FNO\\common.py": "1e95beebad064042bf9a728c738bfa9a6671a1518581f9420b44482370875c0b",
+    "..\\DATA_FREE_IAEA_FNO\\confirm.py": "4ff6e1d745c0032b6fae2d90fbfcfaeb399d3585df466a9f4562c134eef390f1",
+    "..\\DATA_FREE_IAEA_FNO\\evaluate.py": "53d870517c34dc515d3f2418ae4c360f0aa376a6d9b565ad2d4cb6f5fc2e86a4",
+    "..\\DATA_FREE_IAEA_FNO\\field_convergence.py": "4f1e767af887c26ed920a7cdb2f08597b81e6423ebcfa8082b0fb5ba26c7680a",
+    "..\\DATA_FREE_IAEA_FNO\\fit_diagnosis.py": "7af4ec846ab11e53c58896d3d21f215967e4ed54391102037fd5aa94ae6986fd",
+    "..\\DATA_FREE_IAEA_FNO\\geometry.py": "cee367b5c2aa6b8b079509989f9a8dd3b5d7602ab70995231895f6e58c8f4901",
+    "..\\DATA_FREE_IAEA_FNO\\inference.py": "1e270ecdc5a441b427d4ec37918237b945af734dd13cb56cbf6f1eaaaaf4ca9a",
+    "..\\DATA_FREE_IAEA_FNO\\initial_probe.py": "1af1a47ebbfcef91e297f88d7eabcf1f4daec7bfc7bc466aa89b395562304599",
+    "..\\DATA_FREE_IAEA_FNO\\model.py": "ca488693f2446f7ee01ba773eff422839187fb1eaeaa0372f14c2b220943fe54",
+    "..\\DATA_FREE_IAEA_FNO\\physics.py": "cf3e07d207d958a008aefabcfbd851df0c685419cae95a312de81b8c5449b917",
+    "..\\DATA_FREE_IAEA_FNO\\prepare.py": "7c706963c6ad2465e2cf3fc2252bb58b85edbe9bfb23fa4b15f186948272812c",
+    "..\\DATA_FREE_IAEA_FNO\\reference.py": "eda7f9c52d7d7d02e5451620667ef526b80cc7211e5942677752a3370b59edf2",
+    "..\\DATA_FREE_IAEA_FNO\\reference_checks.py": "eb6b501d4b86683527858f1683db75e3b5bce589d5d74e70c8b8cde689482328",
+    "..\\DATA_FREE_IAEA_FNO\\report.py": "bc2267b23bf285ca45abeb9c0c59c80025484047c541594290d8a6e9be5a5f5b",
+    "..\\DATA_FREE_IAEA_FNO\\specification.py": "31b9734d4e63907b2998168aefb59f13a40152c68a6860adda269e457d50c7ab",
+    "..\\DATA_FREE_IAEA_FNO\\symmetry.py": "f933a0140aa807fbf90718555eed72ddaeb2542d1447de616dfee64b405bf7ad",
+    "..\\DATA_FREE_IAEA_FNO\\tests.py": "c501e8e5339b9a62d54306a858f3d938cd258dfa0ecd9b26790252c55ba396ac",
+    "..\\DATA_FREE_IAEA_FNO\\train.py": "df9a75124548cb83e2b13c41f754752502fde4cd1b92cf9eb135147bfd9bf473",
+    "..\\DATA_FREE_IAEA_FNO\\__init__.py": "03b33a0931a5403a7d2b1bcd7f4b1cc8f4621571a24300c6a90b0d74ef5d6eb7",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\S1_OrdPairUniform_0.pt": "8a5bff03b0378c7d1c9842244261a329dc21beb13518ae38725be6ea601f89f4",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\S1_OrdPairUniform_1.pt": "29d9b7b8574e77a1e019baec733510a8c0e662b4a25725b3448a784603b7159c",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\S1_OrdPairUniform_2.pt": "8192b1ab870b2313e4c267dc11688354c7e375e14d6567f4ecaf1d44a4fece00",
+    "training_audit.csv": "e13ac84d97518595fceaa6309ea8ce9c0410d5bb97e0aa781274dc4ce34e858d"
+  }
+}

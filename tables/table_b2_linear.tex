@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Single-request method & P50 / P95 (ms) & Mean LU / solves & Fallback (\%) & Max. F or A residual \\
+\midrule
+M5 screening & 1.697 / 1.816 & Not solved & N/A & Not enforced \\
+Ordered Arnoldi & 9.008 / 12.555 & 2.000 / 157.208 & 0.0 & 9.71e-10 \\
+Sparse LU + Arnoldi & 11.464 / 13.670 & 2.000 / 154.444 & 0.0 & 9.42e-10 \\
+RQI, M5 start & 7.448 / 11.708 & 1.069 / 2.139 & 0.0 & 9.08e-08 \\
+RQI, uniform start & 20.990 / 26.251 & 4.549 / 43.319 & 21.5 & 8.24e-08 \\
+\bottomrule
+\end{tabular}

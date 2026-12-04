@@ -1,0 +1,185 @@
+{
+  "files": {
+    "common.py": "81fca780f785157acc8d759beb74cff60f66345510f3aef35190e014d687e5cd",
+    "data.py": "8b8fbd9b0a67bdc7ecaabd2b1c0f6b99e3eec0f5ab72db903aba831e8776f6a7",
+    "dev.npz": "61331e6c15ddb9f4019a32c5739cf3e6f1cb4e26d269d0c0173ef0e0b824344a",
+    "dev_manifest.json": "a028569c5df81bd3b34f86fa0f8af0401623d4dc08cb4dc3551f828589a3b288",
+    "evaluate.py": "77ae7c770db960f2d2c8f53a33327bf51d8991a84631ad228494f1cd212fb92f",
+    "execution_note.md": "923f6b33fa4fd9b68d760cfd541e4d56b8462d20a355d5a65b621309f9167fd1",
+    "finish.py": "9ee497575251395e606d709a2e1fccd8c8fb035aaf33197e96a77dc2d7ea5e6c",
+    "fit.py": "dbb67f7678068907e98738c804191a22e7a5fed4e68e3bf078e695849d40388c",
+    "initial_audit.json": "6e08dd842eb2d8029d7794d27670fbc174afaf63e599c2661dad4cad6c51a782",
+    "pair_threshold.json": "f4e8ceb238fe522eaf0438a8be6324234454b5e744bb3ebb306b11bca6ea8177",
+    "pilot_0.00015.json": "c7fc53b2f9a5aa6cf68f5f912d4011e578739533e34d868f56ba8168b4119d8f",
+    "pilot_0.00075.json": "59c749af4bb91d82a051003e5fd07ee82da05e77021dd14855f88ccf1bca38bb",
+    "pilot_0.003.json": "7fb905f1a3cc93b75b72d53ad550f0eb36a07493944b171691452115ac0c314a",
+    "protocol.json": "c0f85178287753b857610556241e3d4412f5ea2bae1685d7a6ca7fa4278c5972",
+    "README.md": "4a7f9b16665d628bab5fa390d85b7aabd9c873112a82c0ed0162385ccb5abe14",
+    "report.py": "c3c5980442781d5341ecac6557bd8f9f8aaf29022caa4fce0c5df6434eab8917",
+    "runtime.py": "9bf931c42e597835efdad38241c42799b33fc7c0636cd9b4c340962249165ba2",
+    "S1_OrdPairUniform_0.json": "fce5938c92ca9956a0e5368478e84f9e6801a39c4dc0972a551d098b13566811",
+    "S1_OrdPairUniform_0.pt": "8a5bff03b0378c7d1c9842244261a329dc21beb13518ae38725be6ea601f89f4",
+    "S1_OrdPairUniform_1.json": "4c7cc9ba0d9c0d717bf91a78824b5038a9ba8de0899c00894fdc3c066e561c75",
+    "S1_OrdPairUniform_1.pt": "29d9b7b8574e77a1e019baec733510a8c0e662b4a25725b3448a784603b7159c",
+    "S1_OrdPairUniform_2.json": "19559654b48b934101c8d56c7e71dfbb9e80e86b8e89acb1f0b5c8ef6f49fc1d",
+    "S1_OrdPairUniform_2.pt": "8192b1ab870b2313e4c267dc11688354c7e375e14d6567f4ecaf1d44a4fece00",
+    "S2_OrdWeakPairFocus_0.json": "924a15a708b9dd480631af57554236798979507936756fe29067fb8c5c342177",
+    "S2_OrdWeakPairFocus_0.pt": "547d9fa412e408c9147044cb7bf725aec5feb601b5c519d3b57fe55331add412",
+    "S2_OrdWeakPairFocus_1.json": "08d7ba99f4772395158de7b04a31a85bb8af3f2d50edd613e347035c31e53f25",
+    "S2_OrdWeakPairFocus_1.pt": "db8d35477b3e74c04828e35c987c61fa07250c38c0f7d1f366193977b505f4c3",
+    "S2_OrdWeakPairFocus_2.json": "c3bc0acc592597c947eeb5cd594ee50aac482dcb884ca9cfb311905fdf69b443",
+    "S2_OrdWeakPairFocus_2.pt": "be1e7cd200dbd09c6584ba1c4d443b7e59daaad09a01daa917d12bd80daf7a6c",
+    "schedule_0_0.npz": "1c02c0ec7dae0aa1e3bd665f4777c5eafcd88dd3967669d67b80f1aa2abf7e5b",
+    "schedule_0_1.npz": "801472826b72f099d3f368c4b27af74ddf3d8aa95fdf5adba70edc5d74cf7365",
+    "schedule_0_2.npz": "a84d585ec2fba3f71b5695cfa2a61ec40e33ab3c8fc62bda7667d5cf60ec524e",
+    "schedule_0_3.npz": "24b26710046c29b4f9e1891d301e0f33b27080a5e6c3ad7fef6b266c23b216df",
+    "schedule_0_4.npz": "945bc1a5e14085056fdf6fc95f73e547d16c34619ae960d898d1119969a101b6",
+    "schedule_0_5.npz": "746d92448f42e535db2879288502b8847ca0dc6143a874d3e03e29fdc0ecfe20",
+    "schedule_1_0.npz": "63b90d63bb3667e68957923711f9fad551ccf54d59da7d90ce09be34649f8aec",
+    "schedule_1_1.npz": "66a1f139597037e7c0d24f580578076639fe6d5e5cf2ad7f5f2407496a70e95e",
+    "schedule_1_2.npz": "24bd74899bc06783547b86cfd98cb89be8c6355f9ebffbac53ee44620b88284f",
+    "schedule_1_3.npz": "f5651ca418abb0b64b6fe3e9bf227f32f611bc2032d08bc978e7780cf6c8037d",
+    "schedule_1_4.npz": "32b2f81ffda06a526ec36619742102d3908a6e048a99ea91968c9e8ccdc9683f",
+    "schedule_1_5.npz": "1b2fdecf2e129c134b75a3eab62e6f4a9fc983a7b1f4cdefbfbf9c5467859bd9",
+    "schedule_2_0.npz": "ff674910643eb1deae8869dacbba6e8d360c292f484a3f63e924bce4cfc9d293",
+    "schedule_2_1.npz": "58cdff5d32173ab40fcc32d7f93ab981d80b4b20f9a58880e6687a46f19b5c81",
+    "schedule_2_2.npz": "dd016843cd5d22933a68cf3639a022cab9f88d65233ba98aa51c1726c976f54e",
+    "schedule_2_3.npz": "3e681ba2f426fa62efc792ac80289a3355eac4787f9016289d168287f73aa315",
+    "schedule_2_4.npz": "3e4377450f7b993e7e70cbc5ae43a8909156a5f03599375e2e683a39291dd27f",
+    "schedule_2_5.npz": "4913ed954545f0a5cd869df2f74bec8ed045db76d1b479bf24968d7088aead0e",
+    "task.py": "4d78e5272480c6457305bde711dccf42aaaf4666d09e19deb587435f9e05f8ee",
+    "timing.py": "1aab1d9290f4d8799528af8a2cd1f108d2a50d6c2ed019c6d4106915576c9ab6",
+    "train.npz": "d8936603bb26a636e315d30d812d55b4aa968957c02314c53b7b8226558d52c1",
+    "train_manifest.json": "838a6906724335ff1e937c2e4bccc0f36f51e250dacf98493e04ffe60baebe2a",
+    "train_pair_strength.csv": "8d1a6c3ad31d570e2cc56109c6300e4728fa1455140ec7a484b8c83ca15b00a7",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\R1_OrdRebalanced_0.pt": "1ac5d28a1e58cf22b106d034f27cb8e8ba3007f59af9d1e7ca0bc3553c361dff",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\R1_OrdRebalanced_1.pt": "c6a781cefdda0597a4693b4ff809b1498ff19eb238bb684d2925c7c72ec43894",
+    "..\\NRMO_EQ34_ORDINARY_COVERAGE\\R1_OrdRebalanced_2.pt": "3297a38cb68a4a837cd1d10271efc399f19a51ad21e055fb9ee9ccb4129ffeba"
+  },
+  "parents": {
+    "NRMO_EQ34_ORDINARY_COVERAGE": {
+      "release": "e37b10ace8b4a791c0c94cb118e46e917c502f7b4cf4a4aa933e05312cf0d8cb",
+      "verified": 71
+    },
+    "NRMO_EQ34_THERMAL_CLOSURE": {
+      "release": "2ed02d028ec018d03748183cc857aa3a8b616d55de691719c94debc26c143c53",
+      "verified": 52
+    }
+  },
+  "selected": {
+    "B0_FrozenR1:0": {
+      "fit": null,
+      "step": 0
+    },
+    "S1_OrdPairUniform:0": {
+      "fit": true,
+      "step": 12000,
+      "train_mean": 0.3643024433317795,
+      "train_worst": 1.3457110460629327,
+      "dev_pass": 2,
+      "dev_max": 0.6278520604918736,
+      "coef": 0
+    },
+    "S2_OrdWeakPairFocus:0": {
+      "fit": true,
+      "step": 18000,
+      "train_mean": 0.3482330977833658,
+      "train_worst": 0.8087213806906872,
+      "dev_pass": 2,
+      "dev_max": 0.7526282486408837,
+      "coef": 0.003
+    },
+    "B0_FrozenR1:1": {
+      "fit": null,
+      "step": 0
+    },
+    "S1_OrdPairUniform:1": {
+      "fit": true,
+      "step": 18000,
+      "train_mean": 0.3441421321979313,
+      "train_worst": 0.7133080400711417,
+      "dev_pass": 2,
+      "dev_max": 0.6702303019603394,
+      "coef": 0
+    },
+    "S2_OrdWeakPairFocus:1": {
+      "fit": true,
+      "step": 15000,
+      "train_mean": 0.3614736531674253,
+      "train_worst": 0.7788500002018871,
+      "dev_pass": 2,
+      "dev_max": 0.6476772963384114,
+      "coef": 0.003
+    },
+    "B0_FrozenR1:2": {
+      "fit": null,
+      "step": 0
+    },
+    "S1_OrdPairUniform:2": {
+      "fit": true,
+      "step": 15000,
+      "train_mean": 0.3513073549672433,
+      "train_worst": 0.7460628742354253,
+      "dev_pass": 2,
+      "dev_max": 0.8789120149348386,
+      "coef": 0
+    },
+    "S2_OrdWeakPairFocus:2": {
+      "fit": true,
+      "step": 18000,
+      "train_mean": 0.3546559841012059,
+      "train_worst": 0.7785059430435765,
+      "dev_pass": 2,
+      "dev_max": 0.7080876309316402,
+      "coef": 0.003
+    }
+  },
+  "units": {
+    "B0_FrozenR1:0": {
+      "absolute_equivariance": 8.326672684688674e-17,
+      "relative_equivariance": 5.710143015207712e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "S1_OrdPairUniform:0": {
+      "absolute_equivariance": 8.326672684688674e-17,
+      "relative_equivariance": 5.133854347741091e-16,
+      "relative_closure": 3.3306690738754696e-16
+    },
+    "S2_OrdWeakPairFocus:0": {
+      "absolute_equivariance": 6.938893903907228e-17,
+      "relative_equivariance": 3.370276370281847e-16,
+      "relative_closure": 1.1102230246251565e-16
+    },
+    "B0_FrozenR1:1": {
+      "absolute_equivariance": 6.938893903907228e-17,
+      "relative_equivariance": 2.862100143671906e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "S1_OrdPairUniform:1": {
+      "absolute_equivariance": 9.71445146547012e-17,
+      "relative_equivariance": 4.040756470669859e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "S2_OrdWeakPairFocus:1": {
+      "absolute_equivariance": 8.326672684688674e-17,
+      "relative_equivariance": 2.739573196158566e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "B0_FrozenR1:2": {
+      "absolute_equivariance": 1.1102230246251565e-16,
+      "relative_equivariance": 4.260556768604746e-16,
+      "relative_closure": 3.3306690738754696e-16
+    },
+    "S1_OrdPairUniform:2": {
+      "absolute_equivariance": 1.1102230246251565e-16,
+      "relative_equivariance": 4.583712578043253e-16,
+      "relative_closure": 2.220446049250313e-16
+    },
+    "S2_OrdWeakPairFocus:2": {
+      "absolute_equivariance": 1.249000902703301e-16,
+      "relative_equivariance": 4.988527186894663e-16,
+      "relative_closure": 1.1102230246251565e-16
+    }
+  },
+  "nominated": "S2_OrdWeakPairFocus"
+}

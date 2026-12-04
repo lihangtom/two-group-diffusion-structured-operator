@@ -1,0 +1,13 @@
+{
+  "6000": {
+    "tensors_equal": false,
+    "max_abs": 0.6134921014308929
+  },
+  "24000": {
+    "tensors_equal": false,
+    "max_abs": 0.7716333866119385
+  },
+  "final_rng_equal": true,
+  "final_ema_equal": false,
+  "indices_sha256": "d1ba9baccac57e9426b565086e6d5a1daa8e20c10bb947634305e36b74ce31a3"
+}

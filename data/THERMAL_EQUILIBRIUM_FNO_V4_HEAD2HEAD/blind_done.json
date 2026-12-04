@@ -1,0 +1,33 @@
+{
+  "rows": {
+    "blind": "0b21bc27ed473826878816ecae622008a8d3f116d5cc984c57d02a2eb6f0a3b5",
+    "cross_v3": "55e25bcbc7f34dc101df80cde6a1ff04ada443eeefccd86d56cabde7376d6346",
+    "canonical": "576184478b77dd924a382e2605bbf92d8042bd9fba8d4ba74d4e9225e81be00e"
+  },
+  "archives": {
+    "THERMAL_EQUILIBRIUM_FNO_V1/release.json": {
+      "count": 42,
+      "digest": "ebe833dde04621ae126b78b0892500e4c855d3c5e4d557e605a52a34c7148eb5"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V1/lock.json": {
+      "count": 28,
+      "digest": "185e3817e8fb2c128813feffbd1b39f02157f7cf73f0f616033ae6115a1b82d1"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V2/release.json": {
+      "count": 63,
+      "digest": "cbecaaf7d8b36560afea85de13080c2a62b31e6825b34893c035c95734a049b7"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V2/freeze.json": {
+      "count": 51,
+      "digest": "8ed68610eb60977249293023e8d45641f20e94320acae0f1db1bc5289e811caf"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V3/release.json": {
+      "count": 67,
+      "digest": "9e51cb92240b6f9605ade653ccc47331175bff9601eaef92dba4514c839d21a9"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V3/freeze.json": {
+      "count": 54,
+      "digest": "2e1af610916bd3741cf0076b4c238e29fb755c3a5be63e82b607104370908e76"
+    }
+  }
+}

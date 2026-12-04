@@ -1,0 +1,28 @@
+{
+  "log": "2915420f476bb0f0bd682dfc4b00d594305efe38bf57f483bb196acaba04b626",
+  "snapshots": 43,
+  "ends": [
+    "linear",
+    "thermal_dev",
+    "thermal_blind",
+    "train_A0_full_0",
+    "train_A1_no_face_0",
+    "train_A2_uniform_rms_0",
+    "train_A3_no_phys_loss_0",
+    "train_A4_const_env_0",
+    "train_A0_full_1",
+    "train_A1_no_face_1",
+    "train_A2_uniform_rms_1",
+    "train_A3_no_phys_loss_1",
+    "train_A4_const_env_1",
+    "train_A0_full_2",
+    "train_A1_no_face_2",
+    "train_A2_uniform_rms_2",
+    "train_A3_no_phys_loss_2",
+    "train_A4_const_env_2",
+    "confirm_linear",
+    "confirm_thermal_blind",
+    "b1_assessment"
+  ],
+  "startup_exception": "First linear parent exited during OpenMP DLL initialization before measured windows. Its dead PID and reservation token were checked before clearing its own lock; successful run used sequential MKL."
+}

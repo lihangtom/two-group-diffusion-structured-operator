@@ -1,0 +1,18 @@
+\begin{tabular}{lrr}
+\toprule
+Symbol or criterion & Linear & Thermal feedback \\
+\midrule
+Mesh; active cells per group & 34 \ensuremath{\times} 34; 964 & 68 \ensuremath{\times} 68; 3,856 \\
+$C/r_{\rm spec}$: width / spectral rank & 72 / 22 & 64 / 12 \\
+u, w: forward / adjoint & Two groups each & Two groups; frozen hot adjoint \\
+P: power level; inlet offset & Not applicable & 0.5\textendash{}1.5; \ensuremath{-}15 to +15 K \\
+Train: states / centres & 9,600 / 3,200 & 5,236 / 2,380 \\
+Development states & 1,456 & 96 \\
+Blind: states / centres & 1,584 / 528 & 136 / 88 \\
+Field gates: mean / worst & u, w, power: \ensuremath{<}1\% / \ensuremath{<}5\% & u, power: \ensuremath{\leq}1\% / \ensuremath{\leq}5\% \\
+Both k errors (pcm) & Mean \ensuremath{<}25; maximum \ensuremath{<}100 & Maximum \ensuremath{<}100 \\
+Additional criterion & All defined response signs correct & Stretch: maximum bilinear \ensuremath{<}30 pcm \\
+Separate V5 blind: states / centres & 1,584 / 528 & Not part of V5 \\
+V5 archived timing & Batch 1; host to host & Separate benchmark \\
+\bottomrule
+\end{tabular}

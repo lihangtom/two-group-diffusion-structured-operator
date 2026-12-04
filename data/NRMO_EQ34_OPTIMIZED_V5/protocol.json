@@ -1,0 +1,28 @@
+{
+  "parents": {
+    "NRMO_EQ34_VS_STANDARD_FNO": {
+      "release": "0ac744d8d99dc51d559360fd9ccb6d72f0b2f74b6d5d0f1ac4c170e3fd7ada5b",
+      "protocol": "d9697b53e8f1a29cc67c387b2b97e773a09b0ce0f854476d4bb6216a3d63ec95",
+      "items": 75
+    },
+    "NRMO_EQ34_SIGN_CLOSURE": {
+      "release": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01",
+      "protocol": "c0f85178287753b857610556241e3d4412f5ea2bae1685d7a6ca7fa4278c5972",
+      "items": 69
+    }
+  },
+  "sources": {
+    "fit.py": "ecdc1be7a3374d70f9006a0c9b65aa2c961059cf0ca26f7e1c564c683ca2e10e",
+    "config.py": "e16ead0026bcbb9c9ac1649951d940d0e07eb3b89532470711e88ee02cb995cf"
+  },
+  "seed": [
+    0,
+    1,
+    2
+  ],
+  "pilot": "M4 seed0, matched 900 steps: uniform vs replay vs replay+robust ordinary differential. Select mode by best raw/EMA dev rank; EMA vs raw evaluated within each. Never reuse pilot weights.",
+  "scratch": "48000 continuous updates, 24000 exact EMA secondary endpoint; dev ranks from 3000..48000 choose primary model, earliest ties, EMA preferred. No blind-based changes.",
+  "diagnosis": "Compare dev center power in bottom gap decile vs rest; report pilot and conditional evidence, not a causal proof.",
+  "reliability": "Log-ridge on dev only, separate per seed. Inputs: direct/adjoint relative residual norms, low-frequency projected residuals, dual k discrepancy; no true gap or label at deployment. Rank-based coverage is cohort diagnostic; additionally evaluate actual dev-locked thresholds.",
+  "timing": "CPU FP64 to normalized fields, power, dual k on host. Compare same materials. CPU sparse LU with Krylov eigensolver. Separate risk-enabled latency."
+}

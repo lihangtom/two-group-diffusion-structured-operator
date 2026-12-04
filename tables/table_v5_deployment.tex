@@ -1,0 +1,14 @@
+\begin{tabular}{lrrr}
+\toprule
+Arm / path & P50 (ms) & P95 (ms) & CPU / path (P50) \\
+\midrule
+CPU\_FOM / scipy\_splu\_arpack & 11.746 & 14.007 & 1.000 \\
+M4 / eager & 14.027 & 20.953 & 0.839 \\
+M5 / eager & 14.148 & 21.005 & 0.835 \\
+M0 / graph & 0.495 & 0.580 & 23.725 \\
+M1 / graph & 0.851 & 0.951 & 13.836 \\
+M4 / graph & 1.603 & 1.778 & 7.326 \\
+M5 / graph & 1.600 & 1.751 & 7.344 \\
+M5 / graph\_risk & 1.734 & 1.895 & 6.786 \\
+\bottomrule
+\end{tabular}

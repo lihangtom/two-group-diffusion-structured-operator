@@ -1,0 +1,43 @@
+{
+  "source": {
+    "cfg.py": "95d8024eddedd22fcbb37cbffe0ac6c0fcbd97e1e8be8fb37a4ee605159910d2",
+    "b1.py": "9fd58b9dc4e1fedfd456f0f10d52acd53a75f8482af02c2208464d2a5f7021b0",
+    "audit.py": "40e27608ad362724493cb7f05fe69c7acf82b2127c7fed0e633a088ded4788f7",
+    "..\\NRMO_EQ34_VS_STANDARD_FNO\\train.py": "cdc597ef0c31a1586c179e2f85752920b5a495fdfc7d1e408b45613111f16551",
+    "..\\NRMO_EQ34_VS_STANDARD_FNO\\core.py": "0beadd46cd83f72242328b0d0d1b188a8caab05a1426ef525eda11d5ff9eacc9",
+    "..\\NRMO_EQ34_VS_STANDARD_FNO\\model.py": "3137da453037bf2c8846b53c4b75c22da9274d26137cae0ec16d8a45a57cdaee",
+    "..\\NRMO_EQ34_VS_STANDARD_FNO\\assets.npz": "c9eae3ba446d1f705ac316f896a5345600a482dc587c1a4e9bfe42b99cab2a78",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\task.py": "4d78e5272480c6457305bde711dccf42aaaf4666d09e19deb587435f9e05f8ee",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\train.npz": "d8936603bb26a636e315d30d812d55b4aa968957c02314c53b7b8226558d52c1",
+    "..\\NRMO_EQ34_SIGN_CLOSURE\\dev.npz": "61331e6c15ddb9f4019a32c5739cf3e6f1cb4e26d269d0c0173ef0e0b824344a"
+  },
+  "idx": {
+    "0": "137f1cbd42afb53c66f1a50e76764e3a588f1f927904492c63f7191ee8d4831c",
+    "1": "9951232ec83d6ec9e830cc0431eb9f51043178962bbf7a45b9e081ab7ff53925",
+    "2": "328871afac086d5dfbad7643b8bc2af4f8e763494d3c129b4597d9dcfa8bbf7d"
+  },
+  "params": 673800,
+  "sha_parent": {
+    "NRMO_EQ34_VS_STANDARD_FNO": {
+      "n": 75,
+      "release": "0ac744d8d99dc51d559360fd9ccb6d72f0b2f74b6d5d0f1ac4c170e3fd7ada5b"
+    },
+    "NRMO_EQ34_SIGN_CLOSURE": {
+      "n": 69,
+      "release": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01"
+    },
+    "NRMO_EQ34_OPTIMIZED_V5": {
+      "n": 67,
+      "release": "6ea153f653c84885658f1401ffcb2165f3014c9c4581a88cec8f10cbc5d2ec0b"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V3": {
+      "n": 67,
+      "release": "9e51cb92240b6f9605ade653ccc47331175bff9601eaef92dba4514c839d21a9"
+    },
+    "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD": {
+      "n": 84,
+      "release": "7e346da06e58dc2a222e3166b492fd9c900eedb9c9ba2906b892b2c086c92a54"
+    },
+    "roadmap": "28a189009702b422b033a46b592a8f67a4af73e8a4e94508fca4cc44a93bcb84"
+  }
+}

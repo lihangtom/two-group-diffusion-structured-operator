@@ -1,0 +1,5 @@
+{
+  "n": 624,
+  "max_validation": 1.0543020459260079e-09,
+  "solver": "full sparse LU + two single-mode ARPACK eigensolves, ncv=16, tol=2e-10, one BLAS thread; refactor every input"
+}

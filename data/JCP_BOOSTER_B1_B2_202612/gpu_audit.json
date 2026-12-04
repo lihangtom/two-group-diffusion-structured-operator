@@ -1,0 +1,12 @@
+{
+  "kept": 151,
+  "discarded": 0,
+  "polls": 670,
+  "retained_foreign_compute_pids": [],
+  "watch_sha": {
+    "thermal": "d5eb1be9d4b8e1c3687a9bdacb7fd07775ba45a4d71d351453a03d93d4158b08",
+    "linear": "712ec67ce37d9fe7b18e2a74461a9cf89ed6fbbef7c2fdfb3e41c9cb7780a7c9"
+  },
+  "primary": "independent observer",
+  "initial_windows": 151
+}

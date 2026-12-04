@@ -1,0 +1,1535 @@
+{
+  "format_version": 1,
+  "files": {
+    "LICENSE": {
+      "sha256": "a31e50433466cdedb3c7477d4aa1e43e7e5be48415e3fd810f95a3e7031c34b6",
+      "kind": "generated"
+    },
+    "README.md": {
+      "sha256": "add9d3dab1497efa57c67dbc9b4ec1977471a9191890d91aea002e1e595cb10e",
+      "kind": "generated"
+    },
+    "archived_score_checks.py": {
+      "sha256": "a66edbd723600fd9ba4e353e154ac274883b3e845b4ecd6d6ac127ffcc71049e",
+      "kind": "generated"
+    },
+    "booster_audit.py": {
+      "sha256": "a1370185ccc025962a5d6506817dfa948f063c1828733a5d95e4481132209a9a",
+      "kind": "generated"
+    },
+    "booster_evidence.py": {
+      "sha256": "091e6f2b2146c5d92537ae74c7e2fa71818d39cf8117ca7fe1c3659474202832",
+      "kind": "generated"
+    },
+    "check_tables.py": {
+      "sha256": "a1504a3625c6d861020107f05ac4a0cf763cfd8b4a010106d13aed96af516067",
+      "kind": "generated"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A0_full_0.json": {
+      "sha256": "d2958b0b47a86bad5736444798719132cb2b5bba7029e3feae7af65c72014bbc",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A0_full_0.json",
+      "frozen_sha256": "d2958b0b47a86bad5736444798719132cb2b5bba7029e3feae7af65c72014bbc"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A0_full_1.json": {
+      "sha256": "4bf5716d786db1d8d199ada91f46d220a0cf6ca18f832eb596590bc637c9fdeb",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A0_full_1.json",
+      "frozen_sha256": "4bf5716d786db1d8d199ada91f46d220a0cf6ca18f832eb596590bc637c9fdeb"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A0_full_2.json": {
+      "sha256": "2f859da2c49dc13bd20de631fcedbfd866fb17c2648618295bc8f7a9ca7b9182",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A0_full_2.json",
+      "frozen_sha256": "2f859da2c49dc13bd20de631fcedbfd866fb17c2648618295bc8f7a9ca7b9182"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A1_no_face_0.json": {
+      "sha256": "d9181416af681cdb0a26e0f1368bb52434e38cb31f369924dfbe80fb2fa5d14e",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A1_no_face_0.json",
+      "frozen_sha256": "d9181416af681cdb0a26e0f1368bb52434e38cb31f369924dfbe80fb2fa5d14e"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A1_no_face_1.json": {
+      "sha256": "bda175c35194dd8766e566727fb597f255b2b2b82d523d1deb741b419c8c3ccb",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A1_no_face_1.json",
+      "frozen_sha256": "bda175c35194dd8766e566727fb597f255b2b2b82d523d1deb741b419c8c3ccb"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A1_no_face_2.json": {
+      "sha256": "cdf7bcf2ffd91005cc7ff273b484cbe2f211243e68b89d2760534e166a58f5b1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A1_no_face_2.json",
+      "frozen_sha256": "cdf7bcf2ffd91005cc7ff273b484cbe2f211243e68b89d2760534e166a58f5b1"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_0.json": {
+      "sha256": "78acbe42b17d1fe55d0e79243477ece779ed848bc1ee53e8cfd092f7c05361e6",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_0.json",
+      "frozen_sha256": "78acbe42b17d1fe55d0e79243477ece779ed848bc1ee53e8cfd092f7c05361e6"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_1.json": {
+      "sha256": "cd0bd52fd62f6c550deabf1e94edc7d9c4da5ce0393b1bcdc279fc241eba5959",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_1.json",
+      "frozen_sha256": "cd0bd52fd62f6c550deabf1e94edc7d9c4da5ce0393b1bcdc279fc241eba5959"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_2.json": {
+      "sha256": "34bdad7bece66b4360499f116412ebfdbd73524b06bdcb82b3446334dd1eaa83",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A2_uniform_rms_2.json",
+      "frozen_sha256": "34bdad7bece66b4360499f116412ebfdbd73524b06bdcb82b3446334dd1eaa83"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_0.json": {
+      "sha256": "bf3063a2a76bfc111521297681fe469def73b511eb305bd2ed7304327a0f4a39",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_0.json",
+      "frozen_sha256": "bf3063a2a76bfc111521297681fe469def73b511eb305bd2ed7304327a0f4a39"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_1.json": {
+      "sha256": "0c04d1ef62a3e4c82b9f383270cc1274d4d041d92e4ed2c76a71435783d58a7f",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_1.json",
+      "frozen_sha256": "0c04d1ef62a3e4c82b9f383270cc1274d4d041d92e4ed2c76a71435783d58a7f"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_2.json": {
+      "sha256": "f0aa69db300dbff7e35cf0e8f3c987e47c453824483b9a221894123072b8df9f",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A3_no_phys_loss_2.json",
+      "frozen_sha256": "f0aa69db300dbff7e35cf0e8f3c987e47c453824483b9a221894123072b8df9f"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A4_const_env_0.json": {
+      "sha256": "f8b43003731ccaf90e847b96d2d2523f9516e7dd3104c82d67ea2373a1bcbba8",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A4_const_env_0.json",
+      "frozen_sha256": "f8b43003731ccaf90e847b96d2d2523f9516e7dd3104c82d67ea2373a1bcbba8"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A4_const_env_1.json": {
+      "sha256": "73267aa91c0ddb145fb2fdf2eb619a6fc965fcfcbdd638130f1ba064493ffe3a",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A4_const_env_1.json",
+      "frozen_sha256": "73267aa91c0ddb145fb2fdf2eb619a6fc965fcfcbdd638130f1ba064493ffe3a"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/A4_const_env_2.json": {
+      "sha256": "af27b658fee6f50740b2d74432b6af6ea4a88ffaff57a28fcc4ae53f521fb1d6",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/A4_const_env_2.json",
+      "frozen_sha256": "af27b658fee6f50740b2d74432b6af6ea4a88ffaff57a28fcc4ae53f521fb1d6"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/a0_drift.csv": {
+      "sha256": "f2ed70468173a3b28645582b070cd4264123ae58c999c5e40405f57717125974",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/a0_drift.csv",
+      "frozen_sha256": "f2ed70468173a3b28645582b070cd4264123ae58c999c5e40405f57717125974"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b1_ablation_summary.csv": {
+      "sha256": "9d1f96316ee6d09c485f2ca83c976e00a6132d8af50b7842339c617100a85927",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b1_ablation_summary.csv",
+      "frozen_sha256": "9d1f96316ee6d09c485f2ca83c976e00a6132d8af50b7842339c617100a85927"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b1_canonical_11a2.csv": {
+      "sha256": "2ce328fcbc0a054bd3573263ac21d5748461c1bdcb7e0c6270b748e0b1fca491",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b1_canonical_11a2.csv",
+      "frozen_sha256": "2ce328fcbc0a054bd3573263ac21d5748461c1bdcb7e0c6270b748e0b1fca491"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b1_initialization_audit.csv": {
+      "sha256": "99e7a96214df9225bb3f48df69a4d72a78931ce718d8502a46be1cca3ce76ab4",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b1_initialization_audit.csv",
+      "frozen_sha256": "99e7a96214df9225bb3f48df69a4d72a78931ce718d8502a46be1cca3ce76ab4"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b1_paired_bootstrap.csv": {
+      "sha256": "cc4795619cbcca8f0f11627ee51902ec185f9f09d68ef25ee8d25961bc420b6b",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b1_paired_bootstrap.csv",
+      "frozen_sha256": "cc4795619cbcca8f0f11627ee51902ec185f9f09d68ef25ee8d25961bc420b6b"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b1_scores.npz": {
+      "sha256": "49632b5bd6206978867abc56af75d9bd555b9d5bc6fd1ec199f4492e1cfb12bf",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b1_scores.npz",
+      "frozen_sha256": "49632b5bd6206978867abc56af75d9bd555b9d5bc6fd1ec199f4492e1cfb12bf"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b1_training_lock.json": {
+      "sha256": "ce8d1b3f54467a1d7eb7523f55ebee414bcbae6ca0a238c53ab06e59ffb0bca0",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b1_training_lock.json",
+      "frozen_sha256": "ce8d1b3f54467a1d7eb7523f55ebee414bcbae6ca0a238c53ab06e59ffb0bca0"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_linear_batch_throughput.csv": {
+      "sha256": "74ca5386e87c222f79f7ac163d2aea2cfbd02c335f3a2cb0f019b06e32ce67b6",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_linear_batch_throughput.csv",
+      "frozen_sha256": "74ca5386e87c222f79f7ac163d2aea2cfbd02c335f3a2cb0f019b06e32ce67b6"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_linear_solvers.csv": {
+      "sha256": "139bc991f966dce43172288f94d62b8dfbc62b49f4bedeec7bb81c5d9d496ce1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_linear_solvers.csv",
+      "frozen_sha256": "139bc991f966dce43172288f94d62b8dfbc62b49f4bedeec7bb81c5d9d496ce1"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_nominal_assembly_terms.csv": {
+      "sha256": "f0f3c4796682553de85aa2f3b81ecb2f25b340335582ca10895fa161d3f82564",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_nominal_assembly_terms.csv",
+      "frozen_sha256": "f0f3c4796682553de85aa2f3b81ecb2f25b340335582ca10895fa161d3f82564"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_nominal_decomposition.csv": {
+      "sha256": "c05b992360e6cd3d56c19c5b300e7f04518179e87daee5d1f52bf59f62d223ee",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_nominal_decomposition.csv",
+      "frozen_sha256": "c05b992360e6cd3d56c19c5b300e7f04518179e87daee5d1f52bf59f62d223ee"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_nominal_shape_amplitude.csv": {
+      "sha256": "41fa2daa813f0276dae57ca02de1d2a8abf64b101c6992aedcecc6e48321534e",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_nominal_shape_amplitude.csv",
+      "frozen_sha256": "41fa2daa813f0276dae57ca02de1d2a8abf64b101c6992aedcecc6e48321534e"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_thermal_jfnk.csv": {
+      "sha256": "07e9b40ab7adbf10b7c83dae6d62dd6d962b1c623c40ccc7206d60b84d72dce1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_thermal_jfnk.csv",
+      "frozen_sha256": "07e9b40ab7adbf10b7c83dae6d62dd6d962b1c623c40ccc7206d60b84d72dce1"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/b2_thermal_rebase_isolation.csv": {
+      "sha256": "e597c0bc0965648b9775fb9bfe56445c600c9e46f8eec98d82fbf7ac690be133",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/b2_thermal_rebase_isolation.csv",
+      "frozen_sha256": "e597c0bc0965648b9775fb9bfe56445c600c9e46f8eec98d82fbf7ac690be133"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/blind_manifest.json": {
+      "sha256": "77b54551ed2e3035f8334b9e9eb45ef00c8b87065bab775bdc53f9ab4f86fabd",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/blind_manifest.json",
+      "frozen_sha256": "77b54551ed2e3035f8334b9e9eb45ef00c8b87065bab775bdc53f9ab4f86fabd"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/cpu_audit.json": {
+      "sha256": "808644e35dcf0f1839735a906fd46ef37c381fb3e9e99fbca486520589577c7d",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/cpu_audit.json",
+      "frozen_sha256": "808644e35dcf0f1839735a906fd46ef37c381fb3e9e99fbca486520589577c7d"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/freeze.json": {
+      "sha256": "514215f3a39e21e6796b4e37b51a681244f4e8f25bf74d0391fabdbb659c7345",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/freeze.json",
+      "frozen_sha256": "514215f3a39e21e6796b4e37b51a681244f4e8f25bf74d0391fabdbb659c7345"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/gpu_audit.json": {
+      "sha256": "e04bf7ef322534ecba334a78f2b79511521dbe8c784c50f2269ab167528c800a",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/gpu_audit.json",
+      "frozen_sha256": "e04bf7ef322534ecba334a78f2b79511521dbe8c784c50f2269ab167528c800a"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/linear_screening_accuracy.csv": {
+      "sha256": "c99c29b41467496d082750319ec74ffe244ef67bdfc5a45052a67babc28476f2",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/linear_screening_accuracy.csv",
+      "frozen_sha256": "c99c29b41467496d082750319ec74ffe244ef67bdfc5a45052a67babc28476f2"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/linear_single_raw.csv": {
+      "sha256": "ed0bf1ba7f56f7ec9aebb8b178e4b7102e433e4d86031ceffc6bb131446f80ed",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/linear_single_raw.csv",
+      "frozen_sha256": "ed0bf1ba7f56f7ec9aebb8b178e4b7102e433e4d86031ceffc6bb131446f80ed"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/module_rank.csv": {
+      "sha256": "cf020ee412bb5c0b0a3c4227e19277c02a22d28012a7d489ad73a91e7e954aaf",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/module_rank.csv",
+      "frozen_sha256": "cf020ee412bb5c0b0a3c4227e19277c02a22d28012a7d489ad73a91e7e954aaf"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/observer_comparison.csv": {
+      "sha256": "aad8d5cbc2092176b9ef769f5669f48e74ed8d42172a810068f5176b28956eaf",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/observer_comparison.csv",
+      "frozen_sha256": "aad8d5cbc2092176b9ef769f5669f48e74ed8d42172a810068f5176b28956eaf"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/opened.json": {
+      "sha256": "d9f20a214c750a168f6825326386eaf169fc3b73077cc366edde29792db56bd0",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/opened.json",
+      "frozen_sha256": "d9f20a214c750a168f6825326386eaf169fc3b73077cc366edde29792db56bd0"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/panel_index.npz": {
+      "sha256": "4a69617844ac2277ca58c723131747d8ae4713c4f5cb7d0a814da42105abd3de",
+      "kind": "selected-arrays",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/blind_test.npz",
+      "frozen_sha256": "d6ce27fd333d1892ffca9619fd01bfc416f45dbd32cbd30012ec65376dd1d719"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/protocol.json": {
+      "sha256": "58989d5090a216b8edbd6f4e1291e48e535c076290375401d3e7f34b5c2acb4e",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/protocol.json",
+      "frozen_sha256": "58989d5090a216b8edbd6f4e1291e48e535c076290375401d3e7f34b5c2acb4e"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/rank_contrasts.csv": {
+      "sha256": "f9ae11718d5a4434365f54fee7f2e6dfe673e6a71e0d94926ec47830f1ce4a0c",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/rank_contrasts.csv",
+      "frozen_sha256": "f9ae11718d5a4434365f54fee7f2e6dfe673e6a71e0d94926ec47830f1ce4a0c"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/rebase_paired.csv": {
+      "sha256": "6fb320aa3e73a6b771221551f600af2cb3a52843e627dc62a472e4f8f7475bb1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/rebase_paired.csv",
+      "frozen_sha256": "6fb320aa3e73a6b771221551f600af2cb3a52843e627dc62a472e4f8f7475bb1"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/release.json": {
+      "sha256": "cdffbd731d19b489bdfd2b83e5ca9faa6f3573e94291898b77d913ecd88e65d9",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/release.json",
+      "frozen_sha256": "cdffbd731d19b489bdfd2b83e5ca9faa6f3573e94291898b77d913ecd88e65d9"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/thermal_dev_validation.csv": {
+      "sha256": "17d0abaf6e0b43a275df1536bc52937d24f2f0eee49db53bc1191fa7a6efd357",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/thermal_dev_validation.csv",
+      "frozen_sha256": "17d0abaf6e0b43a275df1536bc52937d24f2f0eee49db53bc1191fa7a6efd357"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/thermal_solver_summary.csv": {
+      "sha256": "26a1dd0abbeaabc52fb953f7cb744bab1e78bdaf77d3a3bb1531af4ade341064",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/thermal_solver_summary.csv",
+      "frozen_sha256": "26a1dd0abbeaabc52fb953f7cb744bab1e78bdaf77d3a3bb1531af4ade341064"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_linear_batch_throughput.csv": {
+      "sha256": "74ca5386e87c222f79f7ac163d2aea2cfbd02c335f3a2cb0f019b06e32ce67b6",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_linear_batch_throughput.csv",
+      "frozen_sha256": "74ca5386e87c222f79f7ac163d2aea2cfbd02c335f3a2cb0f019b06e32ce67b6"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_linear_solvers.csv": {
+      "sha256": "139bc991f966dce43172288f94d62b8dfbc62b49f4bedeec7bb81c5d9d496ce1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_linear_solvers.csv",
+      "frozen_sha256": "139bc991f966dce43172288f94d62b8dfbc62b49f4bedeec7bb81c5d9d496ce1"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_thermal_jfnk.csv": {
+      "sha256": "07e9b40ab7adbf10b7c83dae6d62dd6d962b1c623c40ccc7206d60b84d72dce1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_thermal_jfnk.csv",
+      "frozen_sha256": "07e9b40ab7adbf10b7c83dae6d62dd6d962b1c623c40ccc7206d60b84d72dce1"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_thermal_rebase_isolation.csv": {
+      "sha256": "e597c0bc0965648b9775fb9bfe56445c600c9e46f8eec98d82fbf7ac690be133",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_confirmation/b2_thermal_rebase_isolation.csv",
+      "frozen_sha256": "e597c0bc0965648b9775fb9bfe56445c600c9e46f8eec98d82fbf7ac690be133"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_confirmation/linear_single_raw.csv": {
+      "sha256": "ed0bf1ba7f56f7ec9aebb8b178e4b7102e433e4d86031ceffc6bb131446f80ed",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_confirmation/linear_single_raw.csv",
+      "frozen_sha256": "ed0bf1ba7f56f7ec9aebb8b178e4b7102e433e4d86031ceffc6bb131446f80ed"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_linear_batch_throughput.csv": {
+      "sha256": "472df898ab1b692759b04cd257f40b3f7900df824d090008c8061fd8cbdfd93c",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_linear_batch_throughput.csv",
+      "frozen_sha256": "472df898ab1b692759b04cd257f40b3f7900df824d090008c8061fd8cbdfd93c"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_linear_solvers.csv": {
+      "sha256": "b72979dedc11c532cff91b8f3b4ebc8572f17cd4487455f3a4a07a2471e2db71",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_linear_solvers.csv",
+      "frozen_sha256": "b72979dedc11c532cff91b8f3b4ebc8572f17cd4487455f3a4a07a2471e2db71"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_thermal_jfnk.csv": {
+      "sha256": "3f27fe9d3b809878c660cea6353824eb7cd4c7055aacae9eb10b879386d94895",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_thermal_jfnk.csv",
+      "frozen_sha256": "3f27fe9d3b809878c660cea6353824eb7cd4c7055aacae9eb10b879386d94895"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_thermal_rebase_isolation.csv": {
+      "sha256": "e6841f56988264bb10072f5e944987a77a7a87d2c1847cd34ee04b5e90ad7784",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_first_pass/b2_thermal_rebase_isolation.csv",
+      "frozen_sha256": "e6841f56988264bb10072f5e944987a77a7a87d2c1847cd34ee04b5e90ad7784"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_first_pass/linear_single_raw.csv": {
+      "sha256": "ae78773a08505605fc387796acf8d2d13052a1ff9f0e8b592c0e78347d2e2be2",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_first_pass/linear_single_raw.csv",
+      "frozen_sha256": "ae78773a08505605fc387796acf8d2d13052a1ff9f0e8b592c0e78347d2e2be2"
+    },
+    "data/JCP_BOOSTER_B1_B2_202612/timing_lock.json": {
+      "sha256": "9f482b71418251b0e9e92f94ed02d3171f2a5490d9df9662206ec1ed0c20d6a1",
+      "kind": "byte-identical",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/timing_lock.json",
+      "frozen_sha256": "9f482b71418251b0e9e92f94ed02d3171f2a5490d9df9662206ec1ed0c20d6a1"
+    },
+    "data/NRMO_EQ34_DIRECT/test_manifest.json": {
+      "sha256": "a97eff8c41666ca096c8df1b5261a35b88c255fc1cc75703a79f71b072265c22",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_DIRECT/test_manifest.json",
+      "frozen_sha256": "a97eff8c41666ca096c8df1b5261a35b88c255fc1cc75703a79f71b072265c22"
+    },
+    "data/NRMO_EQ34_DIRECT/train_manifest.json": {
+      "sha256": "4ad6c42b268bccd6b3e8fdf5b643b4b7d33d07ca7e52bf344c7bc5739859ca63",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_DIRECT/train_manifest.json",
+      "frozen_sha256": "4ad6c42b268bccd6b3e8fdf5b643b4b7d33d07ca7e52bf344c7bc5739859ca63"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/blind_manifest.json": {
+      "sha256": "056563b405846cc49f3926359790217d29f13ce46f2306d66990508fa37cc3eb",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/blind_manifest.json",
+      "frozen_sha256": "056563b405846cc49f3926359790217d29f13ce46f2306d66990508fa37cc3eb"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/blind_summary.csv": {
+      "sha256": "249c4244b8453b251c6d62668e28458e02fba9cadfb7f676fbc15755ddbc7df0",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/blind_summary.csv",
+      "frozen_sha256": "249c4244b8453b251c6d62668e28458e02fba9cadfb7f676fbc15755ddbc7df0"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/budget_dev.csv": {
+      "sha256": "7f1ff3e57d208690b8bb04bbf57b8cef7789b7f9201dd51bd98abf520de747f0",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/budget_dev.csv",
+      "frozen_sha256": "7f1ff3e57d208690b8bb04bbf57b8cef7789b7f9201dd51bd98abf520de747f0"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/calibration.json": {
+      "sha256": "d76e42e06f1921c1920002db4749ac51fe490785ea0dbdb0b108e2c0f2fc66a0",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/calibration.json",
+      "frozen_sha256": "d76e42e06f1921c1920002db4749ac51fe490785ea0dbdb0b108e2c0f2fc66a0"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/canonical_iaea_11a2.csv": {
+      "sha256": "acc5afbf8e7affe89962aa0882a2ef89123190ed474e6b915e7718ef82510691",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/canonical_iaea_11a2.csv",
+      "frozen_sha256": "acc5afbf8e7affe89962aa0882a2ef89123190ed474e6b915e7718ef82510691"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/canonical_scores.npz": {
+      "sha256": "235cf401e0d85a9a265a3b90bbf38abc90af2943536b6a5c14e2669eb7233397",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/canonical_scores.npz",
+      "frozen_sha256": "235cf401e0d85a9a265a3b90bbf38abc90af2943536b6a5c14e2669eb7233397"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/center_diagnostics.csv": {
+      "sha256": "dcf54134654fd7bfe6a393343dec801c3fddda9f3db2a27e3402cdfdaed0091a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/center_diagnostics.csv",
+      "frozen_sha256": "dcf54134654fd7bfe6a393343dec801c3fddda9f3db2a27e3402cdfdaed0091a"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/cpu_audit.json": {
+      "sha256": "6c1a5acc7054191bc67e241e39ca3d7477e622bcd1995ba8f3133d3dc3ae73ee",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/cpu_audit.json",
+      "frozen_sha256": "6c1a5acc7054191bc67e241e39ca3d7477e622bcd1995ba8f3133d3dc3ae73ee"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/cpu_samples.csv": {
+      "sha256": "662046e80ae1d9e2b91b574052167ac744a191cf4d9f4b15b09f53f5521d8d3d",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/cpu_samples.csv",
+      "frozen_sha256": "662046e80ae1d9e2b91b574052167ac744a191cf4d9f4b15b09f53f5521d8d3d"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/cuda_graph_latency.csv": {
+      "sha256": "6dd1e0e2367d9dce484ce8e55d49965bd70c508e000c0e6d39af2ba00a89c350",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/cuda_graph_latency.csv",
+      "frozen_sha256": "6dd1e0e2367d9dce484ce8e55d49965bd70c508e000c0e6d39af2ba00a89c350"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/dev_features_0.npz": {
+      "sha256": "2d4e5f66c53611fadb03b720c0044661143fa3a71d08a5dd1976d6fe7332efef",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/dev_features_0.npz",
+      "frozen_sha256": "2d4e5f66c53611fadb03b720c0044661143fa3a71d08a5dd1976d6fe7332efef"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/dev_features_1.npz": {
+      "sha256": "5275a5b4d5fcebd5b689dbb7564802e6812c1e8de600293e49971f69792a743d",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/dev_features_1.npz",
+      "frozen_sha256": "5275a5b4d5fcebd5b689dbb7564802e6812c1e8de600293e49971f69792a743d"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/dev_features_2.npz": {
+      "sha256": "62d4f8fdc266b5c2419345669458f9b9aa6e06c703a781c280fea08ce2a15431",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/dev_features_2.npz",
+      "frozen_sha256": "62d4f8fdc266b5c2419345669458f9b9aa6e06c703a781c280fea08ce2a15431"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/freeze.json": {
+      "sha256": "354f434058de45c2ccfb79acae83c85d4e99f8ff3b935d05480e2f950c459336",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/freeze.json",
+      "frozen_sha256": "354f434058de45c2ccfb79acae83c85d4e99f8ff3b935d05480e2f950c459336"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/fresh_scores.npz": {
+      "sha256": "6298d18adf0e2f5de5d141a804a2539e0863cac2d076bf01a0bb76e34af0c076",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/fresh_scores.npz",
+      "frozen_sha256": "6298d18adf0e2f5de5d141a804a2539e0863cac2d076bf01a0bb76e34af0c076"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/gpu_audit.json": {
+      "sha256": "55695fb95136e8354f17584f20ae06707db6360729a1d73c8727e5362421e6c9",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/gpu_audit.json",
+      "frozen_sha256": "55695fb95136e8354f17584f20ae06707db6360729a1d73c8727e5362421e6c9"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/gpu_samples.csv": {
+      "sha256": "a357f32380eb9054296e018551d61bd2570a7171589e31bd8f234e96475663e8",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/gpu_samples.csv",
+      "frozen_sha256": "a357f32380eb9054296e018551d61bd2570a7171589e31bd8f234e96475663e8"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/graph_equivalence.csv": {
+      "sha256": "9ea3a11b77fe2024f8033f0b39328c9dd0d1927ead992914ef2486663bfed517",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/graph_equivalence.csv",
+      "frozen_sha256": "9ea3a11b77fe2024f8033f0b39328c9dd0d1927ead992914ef2486663bfed517"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/historical_crosscheck.csv": {
+      "sha256": "603f8ba2a52c16870574706f1c1d35ac2bbada8a0595747c4bbfbf4fcf07ae99",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/historical_crosscheck.csv",
+      "frozen_sha256": "603f8ba2a52c16870574706f1c1d35ac2bbada8a0595747c4bbfbf4fcf07ae99"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/history_sign_scores.npz": {
+      "sha256": "9e4ed225d13097583593c19f0afe29159b15a77be186b70b6250b49b0ff5e6fd",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/history_sign_scores.npz",
+      "frozen_sha256": "9e4ed225d13097583593c19f0afe29159b15a77be186b70b6250b49b0ff5e6fd"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/history_vs_scores.npz": {
+      "sha256": "6af44874393be4d0db893a3f5dededc1dc7832df55174f9d216bad3947a96c96",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/history_vs_scores.npz",
+      "frozen_sha256": "6af44874393be4d0db893a3f5dededc1dc7832df55174f9d216bad3947a96c96"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/layout.json": {
+      "sha256": "8257a4487171b403ecc35afe049921300eb850ee4d767a72b5391f866d28f623",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/layout.json",
+      "frozen_sha256": "8257a4487171b403ecc35afe049921300eb850ee4d767a72b5391f866d28f623"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/layout_dev.csv": {
+      "sha256": "4a2661e9d6fcd051365d095345af646653a2eb68502244b9f7d094dd177a261a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/layout_dev.csv",
+      "frozen_sha256": "4a2661e9d6fcd051365d095345af646653a2eb68502244b9f7d094dd177a261a"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/opened.json": {
+      "sha256": "d3d43fd99ec528d9fe78b0ef0e61b3ccf1d71efdacea1a850143bba3705a83d3",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/opened.json",
+      "frozen_sha256": "d3d43fd99ec528d9fe78b0ef0e61b3ccf1d71efdacea1a850143bba3705a83d3"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/paired_bootstrap_ci.csv": {
+      "sha256": "d68456eca51978786f85d54322482c37ab6a16ea3a3a64bffa95a78682aed4ab",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/paired_bootstrap_ci.csv",
+      "frozen_sha256": "d68456eca51978786f85d54322482c37ab6a16ea3a3a64bffa95a78682aed4ab"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/panel_index.npz": {
+      "sha256": "43ec658e508297bd79f3a9d9cfd4fbdd1b70986c715e30d4e24ab9361404ac4f",
+      "kind": "selected-arrays",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/blind_test.npz",
+      "frozen_sha256": "4ae3fd52bd93bdd5cfe2ba449d420a99ac731a5a4d0b1d386f47b4cbafa2b07a"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/pilot_0.json": {
+      "sha256": "dd58c2c4f7d12a2ff640c28747e62fc655c6c018b2c0107580f39d027355a14e",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/pilot_0.json",
+      "frozen_sha256": "dd58c2c4f7d12a2ff640c28747e62fc655c6c018b2c0107580f39d027355a14e"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/pilot_1.json": {
+      "sha256": "c4191756e32c8507a69f0de70e88836692149664c44a6fc4bb53e679f089fce5",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/pilot_1.json",
+      "frozen_sha256": "c4191756e32c8507a69f0de70e88836692149664c44a6fc4bb53e679f089fce5"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/pilot_2.json": {
+      "sha256": "743b78ee017c0f136ca7645211fe16eccb30fa75c4f405e0c534b04c45a79e62",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/pilot_2.json",
+      "frozen_sha256": "743b78ee017c0f136ca7645211fe16eccb30fa75c4f405e0c534b04c45a79e62"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/pilot_decision.json": {
+      "sha256": "536f22d71621e33953e65383758b75ba956ae8822079995c5f28c8826b858a8a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/pilot_decision.json",
+      "frozen_sha256": "536f22d71621e33953e65383758b75ba956ae8822079995c5f28c8826b858a8a"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/protocol.json": {
+      "sha256": "385d7015b79b548c1b7133aca49fa7d7c517a8df71774e00a8dffe88c668a770",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/protocol.json",
+      "frozen_sha256": "385d7015b79b548c1b7133aca49fa7d7c517a8df71774e00a8dffe88c668a770"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/release.json": {
+      "sha256": "6ea153f653c84885658f1401ffcb2165f3014c9c4581a88cec8f10cbc5d2ec0b",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/release.json",
+      "frozen_sha256": "6ea153f653c84885658f1401ffcb2165f3014c9c4581a88cec8f10cbc5d2ec0b"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/reliability_certificate.csv": {
+      "sha256": "5ab354d7c69fa909111a0d5b841203c3641249ca1c9c1263d3861b83bd4fdc57",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/reliability_certificate.csv",
+      "frozen_sha256": "5ab354d7c69fa909111a0d5b841203c3641249ca1c9c1263d3861b83bd4fdc57"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/risk_coverage.csv": {
+      "sha256": "16ea3d3ec57b467dc72017c9f0291a3a6f91048377acdb46829156647298c5d0",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/risk_coverage.csv",
+      "frozen_sha256": "16ea3d3ec57b467dc72017c9f0291a3a6f91048377acdb46829156647298c5d0"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/scipy_residual_check.csv": {
+      "sha256": "880d9e690216e669561101b106e0d3ee92e1ca2fbc5dfab55f6e7e4bbc43d2f7",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/scipy_residual_check.csv",
+      "frozen_sha256": "880d9e690216e669561101b106e0d3ee92e1ca2fbc5dfab55f6e7e4bbc43d2f7"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/timing_lock.json": {
+      "sha256": "4be01dd42fcdc24cd89d1640c308eeaf511859613f29ee766618101549bf9e3f",
+      "kind": "redacted-view",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/timing_lock.json",
+      "frozen_sha256": "3e105f14ad77cd0fa74cd4942e2d11a5a1f7994d6c5cdc09cf88683b7b867e2c"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/train_0.json": {
+      "sha256": "d8496835538a7a4ace959a9eba2605fe7d390eae647f41389bf1be2db8fa4e99",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/train_0.json",
+      "frozen_sha256": "d8496835538a7a4ace959a9eba2605fe7d390eae647f41389bf1be2db8fa4e99"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/train_1.json": {
+      "sha256": "5f20064f5498bf45f04cd7cc2550e3afeb3ac6825a2d97ca946db2261be3cb6a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/train_1.json",
+      "frozen_sha256": "5f20064f5498bf45f04cd7cc2550e3afeb3ac6825a2d97ca946db2261be3cb6a"
+    },
+    "data/NRMO_EQ34_OPTIMIZED_V5/train_2.json": {
+      "sha256": "a8ffde73e0ed60472dd137c8cf5ace12a0d1eee102dc61bf304d89c4f73ce227",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/train_2.json",
+      "frozen_sha256": "a8ffde73e0ed60472dd137c8cf5ace12a0d1eee102dc61bf304d89c4f73ce227"
+    },
+    "data/NRMO_EQ34_ORDINARY_COVERAGE/blind_test_manifest.json": {
+      "sha256": "bf8888b0a700e3493890f44ab05ee822ba21548ae9707e82ba3e6d2f8190eda5",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_ORDINARY_COVERAGE/blind_test_manifest.json",
+      "frozen_sha256": "bf8888b0a700e3493890f44ab05ee822ba21548ae9707e82ba3e6d2f8190eda5"
+    },
+    "data/NRMO_EQ34_ORDINARY_COVERAGE/dev_manifest.json": {
+      "sha256": "d6b41d09942d8e5a68af4e241fce1c4597e828f77d9bdd226cd27978c52e5a1d",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_ORDINARY_COVERAGE/dev_manifest.json",
+      "frozen_sha256": "d6b41d09942d8e5a68af4e241fce1c4597e828f77d9bdd226cd27978c52e5a1d"
+    },
+    "data/NRMO_EQ34_ORDINARY_COVERAGE/train_manifest.json": {
+      "sha256": "cdf1af9b7f1c38eec4bde06ee07c9d01013e96f644b1d790c4505148bd54258a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_ORDINARY_COVERAGE/train_manifest.json",
+      "frozen_sha256": "cdf1af9b7f1c38eec4bde06ee07c9d01013e96f644b1d790c4505148bd54258a"
+    },
+    "data/NRMO_EQ34_SHARED_FACE/dev_manifest.json": {
+      "sha256": "896968cb8205cf4092e5b295680942957313df282860d3dc6c2f50ca520dac76",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SHARED_FACE/dev_manifest.json",
+      "frozen_sha256": "896968cb8205cf4092e5b295680942957313df282860d3dc6c2f50ca520dac76"
+    },
+    "data/NRMO_EQ34_SHARED_FACE/test_manifest.json": {
+      "sha256": "506862532f3b5453105d29ce14c7701375e9225d1a5f5518ebc95ebc3408864f",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SHARED_FACE/test_manifest.json",
+      "frozen_sha256": "506862532f3b5453105d29ce14c7701375e9225d1a5f5518ebc95ebc3408864f"
+    },
+    "data/NRMO_EQ34_SHARED_FACE/train_manifest.json": {
+      "sha256": "5d0eac9e9c495e196da90b474024c911c58fe506f5f147a3db6e2117221c9625",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SHARED_FACE/train_manifest.json",
+      "frozen_sha256": "5d0eac9e9c495e196da90b474024c911c58fe506f5f147a3db6e2117221c9625"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/all_metrics.csv": {
+      "sha256": "4e8e289025212dfc895237bf96ee795c26a5daa154a6f80bc63da21b6a8577e7",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/all_metrics.csv",
+      "frozen_sha256": "4e8e289025212dfc895237bf96ee795c26a5daa154a6f80bc63da21b6a8577e7"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/blind_cases.csv": {
+      "sha256": "71f7de5a712ff3025d76effc247f67eacff6659e4302688465399b0e68f92cb5",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/blind_cases.csv",
+      "frozen_sha256": "71f7de5a712ff3025d76effc247f67eacff6659e4302688465399b0e68f92cb5"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/blind_gate_summary.csv": {
+      "sha256": "b21fc7090effe0f1fb9d060c63dc3b3378bc624932b4e94fa0d6c60431f11054",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/blind_gate_summary.csv",
+      "frozen_sha256": "b21fc7090effe0f1fb9d060c63dc3b3378bc624932b4e94fa0d6c60431f11054"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/blind_lock.json": {
+      "sha256": "515fb17ad52c335dbe8c438af6579fd55038e47a645312376f70494285271726",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/blind_lock.json",
+      "frozen_sha256": "515fb17ad52c335dbe8c438af6579fd55038e47a645312376f70494285271726"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/blind_test_manifest.json": {
+      "sha256": "5f7033b15ef8e27832583d34c13eef1be8106397ef7e4f2a06ba2c7c9bdf3882",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/blind_test_manifest.json",
+      "frozen_sha256": "5f7033b15ef8e27832583d34c13eef1be8106397ef7e4f2a06ba2c7c9bdf3882"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/dev_manifest.json": {
+      "sha256": "a028569c5df81bd3b34f86fa0f8af0401623d4dc08cb4dc3551f828589a3b288",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/dev_manifest.json",
+      "frozen_sha256": "a028569c5df81bd3b34f86fa0f8af0401623d4dc08cb4dc3551f828589a3b288"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/historical_crosschecks.csv": {
+      "sha256": "854b70d152bd615c468737a3de4db78e8f27e89aef363b82694a773da7b40410",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/historical_crosschecks.csv",
+      "frozen_sha256": "854b70d152bd615c468737a3de4db78e8f27e89aef363b82694a773da7b40410"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/latency.csv": {
+      "sha256": "b4168b37c3f860d0d21171af4353185d497b6f55b4a5cb69ec6f8322a67cb58b",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/latency.csv",
+      "frozen_sha256": "b4168b37c3f860d0d21171af4353185d497b6f55b4a5cb69ec6f8322a67cb58b"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/paired_interventions.csv": {
+      "sha256": "df14ea9b86b3ebdca7860871b674fa6507bc3f4466f7972887d0e9f80f85577a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/paired_interventions.csv",
+      "frozen_sha256": "df14ea9b86b3ebdca7860871b674fa6507bc3f4466f7972887d0e9f80f85577a"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/panel_index.npz": {
+      "sha256": "4dc330594e748f9e4e6796df95abe206773ef48d8a569cb4eddcc78af0316a01",
+      "kind": "selected-arrays",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/blind_test.npz",
+      "frozen_sha256": "e489178024ac92ac010f1dd74dc11ead33043184cd2d6b1477378158cc5b685f"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/protocol.json": {
+      "sha256": "c0f85178287753b857610556241e3d4412f5ea2bae1685d7a6ca7fa4278c5972",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/protocol.json",
+      "frozen_sha256": "c0f85178287753b857610556241e3d4412f5ea2bae1685d7a6ca7fa4278c5972"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/release.json": {
+      "sha256": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/release.json",
+      "frozen_sha256": "44e1758bca121d808c0b56a3d96cc7c9661dc752237d33b91d64d6f3d5e28a01"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/sign_transitions.csv": {
+      "sha256": "df29d1910e1b39ac17a03ce1b31c34eacb153446436059aa9fa293985dcde8c7",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/sign_transitions.csv",
+      "frozen_sha256": "df29d1910e1b39ac17a03ce1b31c34eacb153446436059aa9fa293985dcde8c7"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/timing_samples.csv": {
+      "sha256": "d2eda022611c70e31f10585f2d89c78ef8256e50669ab97dd47c601c58f92de1",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/timing_samples.csv",
+      "frozen_sha256": "d2eda022611c70e31f10585f2d89c78ef8256e50669ab97dd47c601c58f92de1"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/train_manifest.json": {
+      "sha256": "838a6906724335ff1e937c2e4bccc0f36f51e250dacf98493e04ffe60baebe2a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/train_manifest.json",
+      "frozen_sha256": "838a6906724335ff1e937c2e4bccc0f36f51e250dacf98493e04ffe60baebe2a"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/train_pair_strength.csv": {
+      "sha256": "8d1a6c3ad31d570e2cc56109c6300e4728fa1455140ec7a484b8c83ca15b00a7",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/train_pair_strength.csv",
+      "frozen_sha256": "8d1a6c3ad31d570e2cc56109c6300e4728fa1455140ec7a484b8c83ca15b00a7"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/weak_pair_diagnostics.csv": {
+      "sha256": "5ea69781f8e3b024c6e2bf9ee05769b4de12c1e1037320ec69e2cf207184a6e0",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/weak_pair_diagnostics.csv",
+      "frozen_sha256": "5ea69781f8e3b024c6e2bf9ee05769b4de12c1e1037320ec69e2cf207184a6e0"
+    },
+    "data/NRMO_EQ34_SIGN_CLOSURE/weights_lock.json": {
+      "sha256": "de062becd6fd5cea8df53e6a7454f711a93f13ccd42a433f9375e5ba412375f4",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_SIGN_CLOSURE/weights_lock.json",
+      "frozen_sha256": "de062becd6fd5cea8df53e6a7454f711a93f13ccd42a433f9375e5ba412375f4"
+    },
+    "data/NRMO_EQ34_THERMAL_CLOSURE/dev_manifest.json": {
+      "sha256": "d2bd10eb6189fe723a560bbfca8da02e350ae96ae05fed97a9d6057e60926b37",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_THERMAL_CLOSURE/dev_manifest.json",
+      "frozen_sha256": "d2bd10eb6189fe723a560bbfca8da02e350ae96ae05fed97a9d6057e60926b37"
+    },
+    "data/NRMO_EQ34_THERMAL_CLOSURE/test_manifest.json": {
+      "sha256": "aadf8a543d195ec1d2c306e39553dfb1c7aac9049acb9c15549720d194f8d325",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_THERMAL_CLOSURE/test_manifest.json",
+      "frozen_sha256": "aadf8a543d195ec1d2c306e39553dfb1c7aac9049acb9c15549720d194f8d325"
+    },
+    "data/NRMO_EQ34_THERMAL_CLOSURE/train_manifest.json": {
+      "sha256": "595dbc17b663783a83c8d9c028ef7332573f9dac42375b44580c5015d4f176f6",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_THERMAL_CLOSURE/train_manifest.json",
+      "frozen_sha256": "595dbc17b663783a83c8d9c028ef7332573f9dac42375b44580c5015d4f176f6"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/all_metrics.csv": {
+      "sha256": "d2ff3a8e3608afd8e79396d3ab700554d1f6e0f8ba35d77c99f796617858effc",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/all_metrics.csv",
+      "frozen_sha256": "d2ff3a8e3608afd8e79396d3ab700554d1f6e0f8ba35d77c99f796617858effc"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/blind_lock.json": {
+      "sha256": "4b22a866c5699120ebe5f8b73d2a5e1ec1d888ff8c733cdcd5251bc147d6951b",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/blind_lock.json",
+      "frozen_sha256": "4b22a866c5699120ebe5f8b73d2a5e1ec1d888ff8c733cdcd5251bc147d6951b"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/blind_manifest.json": {
+      "sha256": "cdacda7ab7b1631b3f5c89aff5ecf8861aa9903138e2017659b9047cea486cff",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/blind_manifest.json",
+      "frozen_sha256": "cdacda7ab7b1631b3f5c89aff5ecf8861aa9903138e2017659b9047cea486cff"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/blind_summary.csv": {
+      "sha256": "9ce1aac9f0c18065d6bca3ded5b843b31baf2a405cf89bfb68e5792fabb3ae8a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/blind_summary.csv",
+      "frozen_sha256": "9ce1aac9f0c18065d6bca3ded5b843b31baf2a405cf89bfb68e5792fabb3ae8a"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/blind_test_scores.npz": {
+      "sha256": "d1dd42fdc0fd3d2dd3cbf7897cdd4332d6821d8fd0baa1a4165b669a6a6de64a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/blind_test_scores.npz",
+      "frozen_sha256": "d1dd42fdc0fd3d2dd3cbf7897cdd4332d6821d8fd0baa1a4165b669a6a6de64a"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/bootstrap_audit.json": {
+      "sha256": "5d776f7a268c822347ef5b1919926e89b09649a2e014abea04cb4ab03d540798",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/bootstrap_audit.json",
+      "frozen_sha256": "5d776f7a268c822347ef5b1919926e89b09649a2e014abea04cb4ab03d540798"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/canonical_iaea_11a2.csv": {
+      "sha256": "362dd45b60431d1e2cfe6c2e60ca5463c09024691512b02298544fa74bbbf5c0",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/canonical_iaea_11a2.csv",
+      "frozen_sha256": "362dd45b60431d1e2cfe6c2e60ca5463c09024691512b02298544fa74bbbf5c0"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/historical_crosscheck.csv": {
+      "sha256": "66a94f59af3b3f05e61c893863c09b32b25f3a31ca76749b8ef5d75e2e0b40f3",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/historical_crosscheck.csv",
+      "frozen_sha256": "66a94f59af3b3f05e61c893863c09b32b25f3a31ca76749b8ef5d75e2e0b40f3"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/historical_scores.npz": {
+      "sha256": "28aca0b28d1edf4d142f76682afd7a563fe6115629af84f6cb3cf1813c516210",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/historical_scores.npz",
+      "frozen_sha256": "28aca0b28d1edf4d142f76682afd7a563fe6115629af84f6cb3cf1813c516210"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/interventions.csv": {
+      "sha256": "ff740f6d860b0ae9510980c7aefb13b3422d4767ba393cb3f9dfce1a19e935b9",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/interventions.csv",
+      "frozen_sha256": "ff740f6d860b0ae9510980c7aefb13b3422d4767ba393cb3f9dfce1a19e935b9"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/latency.csv": {
+      "sha256": "e3a1785b2cba764318d4e5fdfa7fc2776c230881968ce27d0b407f92c9cc724a",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/latency.csv",
+      "frozen_sha256": "e3a1785b2cba764318d4e5fdfa7fc2776c230881968ce27d0b407f92c9cc724a"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/ordinary_endpoint_supplement.csv": {
+      "sha256": "4b783c7e02efa33ca3c1dc8a8278627c2f44ea91c026c05d03a4f401748779ed",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/ordinary_endpoint_supplement.csv",
+      "frozen_sha256": "4b783c7e02efa33ca3c1dc8a8278627c2f44ea91c026c05d03a4f401748779ed"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/paired_bootstrap_ci.csv": {
+      "sha256": "350b0d8147b7a5b89c54446ce5af79cd9ca601a131a3379b9744aa636dc65124",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/paired_bootstrap_ci.csv",
+      "frozen_sha256": "350b0d8147b7a5b89c54446ce5af79cd9ca601a131a3379b9744aa636dc65124"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/panel_index.npz": {
+      "sha256": "bfae66fda5e9365a29694b2ef2e1f8036a1313461930d6310cfd276b77666d19",
+      "kind": "selected-arrays",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/blind_test.npz",
+      "frozen_sha256": "d9f2366ee5aa6dd5cd2edd819a52e280421fd794a1ac65bac349ed9a595f19f2"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/posthoc_projection_ablation.csv": {
+      "sha256": "74b2cb3d40ed2dbab7ba7b3dbc3ff66079fec1fb425640f98fce9864029c4cc6",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/posthoc_projection_ablation.csv",
+      "frozen_sha256": "74b2cb3d40ed2dbab7ba7b3dbc3ff66079fec1fb425640f98fce9864029c4cc6"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/protocol.json": {
+      "sha256": "d9697b53e8f1a29cc67c387b2b97e773a09b0ce0f854476d4bb6216a3d63ec95",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/protocol.json",
+      "frozen_sha256": "d9697b53e8f1a29cc67c387b2b97e773a09b0ce0f854476d4bb6216a3d63ec95"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/release.json": {
+      "sha256": "0ac744d8d99dc51d559360fd9ccb6d72f0b2f74b6d5d0f1ac4c170e3fd7ada5b",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/release.json",
+      "frozen_sha256": "0ac744d8d99dc51d559360fd9ccb6d72f0b2f74b6d5d0f1ac4c170e3fd7ada5b"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/timing_samples.csv": {
+      "sha256": "63e8dd95e1cb7ae29d05969f6a8cf4b74319a89ee22a74dd3cf18a750e068614",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/timing_samples.csv",
+      "frozen_sha256": "63e8dd95e1cb7ae29d05969f6a8cf4b74319a89ee22a74dd3cf18a750e068614"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/training_audit.csv": {
+      "sha256": "e13ac84d97518595fceaa6309ea8ce9c0410d5bb97e0aa781274dc4ce34e858d",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/training_audit.csv",
+      "frozen_sha256": "e13ac84d97518595fceaa6309ea8ce9c0410d5bb97e0aa781274dc4ce34e858d"
+    },
+    "data/NRMO_EQ34_VS_STANDARD_FNO/weights_lock.json": {
+      "sha256": "5fb0890d90f0fb14e80faf58c7b3f99bd6fc159d5c0dffa7cbd4785b7a1c24b1",
+      "kind": "byte-identical",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/weights_lock.json",
+      "frozen_sha256": "5fb0890d90f0fb14e80faf58c7b3f99bd6fc159d5c0dffa7cbd4785b7a1c24b1"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/all_methods.csv": {
+      "sha256": "5b91a9faf085dea5c88580823e90ae19ea465a8f4a9d89ce5823dadb4188c161",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/all_methods.csv",
+      "frozen_sha256": "5b91a9faf085dea5c88580823e90ae19ea465a8f4a9d89ce5823dadb4188c161"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/anderson_history_dev.csv": {
+      "sha256": "ba2fc1ac95bbd725ae3ee0838a450aec926be937abb7beb3b55b7316a27d1fc6",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/anderson_history_dev.csv",
+      "frozen_sha256": "ba2fc1ac95bbd725ae3ee0838a450aec926be937abb7beb3b55b7316a27d1fc6"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_0_timing_lock.json": {
+      "sha256": "c78c9c32223fd7e3535b0e1d1d6a0e2617c06225422dad194bf588e8d91ef277",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_0_timing_lock.json",
+      "frozen_sha256": "c78c9c32223fd7e3535b0e1d1d6a0e2617c06225422dad194bf588e8d91ef277"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_108_timing_lock.json": {
+      "sha256": "e578f0a483711a9740912d552d148b0ce5094766de776057b6dec0ba7003a0cb",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_108_timing_lock.json",
+      "frozen_sha256": "e578f0a483711a9740912d552d148b0ce5094766de776057b6dec0ba7003a0cb"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_120_timing_lock.json": {
+      "sha256": "0eac3ac6b89ff244cc51fcff841ae55f6aa55999e5a79f8b84fa6993d0b00d10",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_120_timing_lock.json",
+      "frozen_sha256": "0eac3ac6b89ff244cc51fcff841ae55f6aa55999e5a79f8b84fa6993d0b00d10"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_12_timing_lock.json": {
+      "sha256": "1a401e0179eb1e544ad05e9c2a94416776be12e39f767165b42e72e2b2928fb2",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_12_timing_lock.json",
+      "frozen_sha256": "1a401e0179eb1e544ad05e9c2a94416776be12e39f767165b42e72e2b2928fb2"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_132_timing_lock.json": {
+      "sha256": "2002947dbdee5317a9a5fb313baed26b25d62b39c4b7ef24d7d11d8964a2d769",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_132_timing_lock.json",
+      "frozen_sha256": "2002947dbdee5317a9a5fb313baed26b25d62b39c4b7ef24d7d11d8964a2d769"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_24_timing_lock.json": {
+      "sha256": "56d9142777dc97aea8dca376c0bc447188056b83410a4ac24733520ce54c15b7",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_24_timing_lock.json",
+      "frozen_sha256": "56d9142777dc97aea8dca376c0bc447188056b83410a4ac24733520ce54c15b7"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_36_timing_lock.json": {
+      "sha256": "31d4de7a43f02cc7102a12201ec4572b88de7fa22b065b6264d4026e1e27fb98",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_36_timing_lock.json",
+      "frozen_sha256": "31d4de7a43f02cc7102a12201ec4572b88de7fa22b065b6264d4026e1e27fb98"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_48_timing_lock.json": {
+      "sha256": "b7dc8cafed1c90860a2f63bb0a209c43b9cb2e22c20d3d6f11cc20e5d7de8cac",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_48_timing_lock.json",
+      "frozen_sha256": "b7dc8cafed1c90860a2f63bb0a209c43b9cb2e22c20d3d6f11cc20e5d7de8cac"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_60_timing_lock.json": {
+      "sha256": "a34c8ba5d860e8c5e12e313fb0d0014e319942eb59af4d3539df205aa84af62c",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_60_timing_lock.json",
+      "frozen_sha256": "a34c8ba5d860e8c5e12e313fb0d0014e319942eb59af4d3539df205aa84af62c"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_72_timing_lock.json": {
+      "sha256": "aabab032cb2b3baf13721e44627160e409ccb2b04074c55bd6b4f7fd0dc2593b",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_72_timing_lock.json",
+      "frozen_sha256": "aabab032cb2b3baf13721e44627160e409ccb2b04074c55bd6b4f7fd0dc2593b"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_84_timing_lock.json": {
+      "sha256": "b69008a0f110a34758a35d52eb4f2a1c8903813447e0ee2baf5c99bd4bad18ea",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_84_timing_lock.json",
+      "frozen_sha256": "b69008a0f110a34758a35d52eb4f2a1c8903813447e0ee2baf5c99bd4bad18ea"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_96_timing_lock.json": {
+      "sha256": "e674892c84ee4a3af35e7edc56d1c2d2a16009a29e1441066b88776e06e21868",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_96_timing_lock.json",
+      "frozen_sha256": "e674892c84ee4a3af35e7edc56d1c2d2a16009a29e1441066b88776e06e21868"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_begin.json": {
+      "sha256": "f859ca2774eeee04d25fb938ed995bbc8a5c0383647a7bb692a82e11b9b8bf7e",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_begin.json",
+      "frozen_sha256": "f859ca2774eeee04d25fb938ed995bbc8a5c0383647a7bb692a82e11b9b8bf7e"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_data.json": {
+      "sha256": "4c5bdf5ddb5c993d389cc96498e439666cfcd24d7f12b29c8f9e17f9fc2bc84e",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_data.json",
+      "frozen_sha256": "4c5bdf5ddb5c993d389cc96498e439666cfcd24d7f12b29c8f9e17f9fc2bc84e"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_done.json": {
+      "sha256": "cee11c52759d357a995ef1ab1d13069b75cf58d274e989320c28b910e3400f79",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_done.json",
+      "frozen_sha256": "cee11c52759d357a995ef1ab1d13069b75cf58d274e989320c28b910e3400f79"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_in_index.npz": {
+      "sha256": "c8a5bc35a2aa7f1d37780f462c43edfe12b927adfcff8dd3a0687e44c0ffafdd",
+      "kind": "selected-arrays",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_in.npz",
+      "frozen_sha256": "d4f73a1531fb69278330e721a91785456284e01ad67df630769988b1ffb7374b"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/blind_raw.jsonl": {
+      "sha256": "231e59958d27f72c905ec6861838d19b584ad5f78f017f72bbaed3039a9e3951",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/blind_raw.jsonl",
+      "frozen_sha256": "231e59958d27f72c905ec6861838d19b584ad5f78f017f72bbaed3039a9e3951"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/dev_data.json": {
+      "sha256": "edae39a5a081e333731607a6139203db53fc741bb649c71496e4c8878c4c7f55",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/dev_data.json",
+      "frozen_sha256": "edae39a5a081e333731607a6139203db53fc741bb649c71496e4c8878c4c7f55"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/dev_in_index.npz": {
+      "sha256": "2505159bea3ee2f72c641291b9c72883c5a66e4c55859ec828f4132a7719bda0",
+      "kind": "selected-arrays",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/dev_in.npz",
+      "frozen_sha256": "d24bab32aaff9b79bf6513ee31f925003f19aff20e82206658101ef3f483cd3f"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/doppler_reactivity_pairs.csv": {
+      "sha256": "ed266af22c4f5057877742fc7d650e0a6350d07d9471bc8043ceecc8e3fa2cb4",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/doppler_reactivity_pairs.csv",
+      "frozen_sha256": "ed266af22c4f5057877742fc7d650e0a6350d07d9471bc8043ceecc8e3fa2cb4"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/freeze.json": {
+      "sha256": "2e1af610916bd3741cf0076b4c238e29fb755c3a5be63e82b607104370908e76",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/freeze.json",
+      "frozen_sha256": "2e1af610916bd3741cf0076b4c238e29fb755c3a5be63e82b607104370908e76"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/frozen_vs_v3.csv": {
+      "sha256": "5cb62e76419d911e6a4cd1c89a0d5bfb46f2777a72fe75cbdd1d5e5c354f9cc6",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/frozen_vs_v3.csv",
+      "frozen_sha256": "5cb62e76419d911e6a4cd1c89a0d5bfb46f2777a72fe75cbdd1d5e5c354f9cc6"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/m1_direct_gates.csv": {
+      "sha256": "08db64bb2841c392249892a201704ff805ff3ca81eb002e9f5df9094e5250e06",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/m1_direct_gates.csv",
+      "frozen_sha256": "08db64bb2841c392249892a201704ff805ff3ca81eb002e9f5df9094e5250e06"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/picard_speedup_comparison.csv": {
+      "sha256": "a1cf0a58940be328138fe990a3a0c530b9e3d7ccfe984e2b8dde3fa9bafe08f4",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/picard_speedup_comparison.csv",
+      "frozen_sha256": "a1cf0a58940be328138fe990a3a0c530b9e3d7ccfe984e2b8dde3fa9bafe08f4"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/release.json": {
+      "sha256": "9e51cb92240b6f9605ade653ccc47331175bff9601eaef92dba4514c839d21a9",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/release.json",
+      "frozen_sha256": "9e51cb92240b6f9605ade653ccc47331175bff9601eaef92dba4514c839d21a9"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/rom_vs_fno_pareto.csv": {
+      "sha256": "cacb6f93d1ee1e8b15f11a83165c7c02f63f1246bd336274e7c9a2709fabfbe7",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/rom_vs_fno_pareto.csv",
+      "frozen_sha256": "cacb6f93d1ee1e8b15f11a83165c7c02f63f1246bd336274e7c9a2709fabfbe7"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/schedule_paired_intervals.csv": {
+      "sha256": "7170db0d224317f80b35739e5e26d8b4b8f3acc097c0ea3b5850e3ac11b9963d",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/schedule_paired_intervals.csv",
+      "frozen_sha256": "7170db0d224317f80b35739e5e26d8b4b8f3acc097c0ea3b5850e3ac11b9963d"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/schedule_trace_audit.csv": {
+      "sha256": "040b55222fc1fb1a3a9de1642b8ca38fc6596b664c67eda5980df4e57ae56894",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/schedule_trace_audit.csv",
+      "frozen_sha256": "040b55222fc1fb1a3a9de1642b8ca38fc6596b664c67eda5980df4e57ae56894"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/step6k_vs_24k_ablation.csv": {
+      "sha256": "3baefdee893ce601d257f35a4e946c7a9278565b9950ae481914291be2462c43",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/step6k_vs_24k_ablation.csv",
+      "frozen_sha256": "3baefdee893ce601d257f35a4e946c7a9278565b9950ae481914291be2462c43"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/train_data.json": {
+      "sha256": "aa5397cfa6b215a55e56de6ec98642967b5950c417c8a00993bee3f635470432",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/train_data.json",
+      "frozen_sha256": "aa5397cfa6b215a55e56de6ec98642967b5950c417c8a00993bee3f635470432"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/train_in_index.npz": {
+      "sha256": "6ebf8d7e5707e26dd665c6389bd26d521e252b0d8e77529691fd9a073c9e1699",
+      "kind": "selected-arrays",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/train_in.npz",
+      "frozen_sha256": "43be72ba84d9cd9f6a86795c73bfd432ca69cf8920480f6587426ff79e977334"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V3/trained.json": {
+      "sha256": "5f2e1f2e9a84b1aafa94cd69e93d7e57f4fa9a29d3e37ad7fd1f0224e0324cea",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/trained.json",
+      "frozen_sha256": "5f2e1f2e9a84b1aafa94cd69e93d7e57f4fa9a29d3e37ad7fd1f0224e0324cea"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_0_timing_lock.json": {
+      "sha256": "b71387bcc48ef0100d5d2847722edc4210099d97d19e6b1e088d9d1bcd7adaa0",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_0_timing_lock.json",
+      "frozen_sha256": "b71387bcc48ef0100d5d2847722edc4210099d97d19e6b1e088d9d1bcd7adaa0"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_108_timing_lock.json": {
+      "sha256": "e6f8c82e752bd6615e236f065cd515cecb203b811a68a085068dbf9b6ea1933a",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_108_timing_lock.json",
+      "frozen_sha256": "e6f8c82e752bd6615e236f065cd515cecb203b811a68a085068dbf9b6ea1933a"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_120_timing_lock.json": {
+      "sha256": "42e8b51defe9ce99e312c23d2a0e3cb1cf875518616d493757aafaae3f71ba15",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_120_timing_lock.json",
+      "frozen_sha256": "42e8b51defe9ce99e312c23d2a0e3cb1cf875518616d493757aafaae3f71ba15"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_12_timing_lock.json": {
+      "sha256": "e206dc92fdb83e18568b0bdc555c0acf10f0c16b8f12b25c2a19a48aabedeaee",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_12_timing_lock.json",
+      "frozen_sha256": "e206dc92fdb83e18568b0bdc555c0acf10f0c16b8f12b25c2a19a48aabedeaee"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_132_timing_lock.json": {
+      "sha256": "93e1c2518e8731a8c7e8c919da8126da0291f547561f86f7b24d2b353899f533",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_132_timing_lock.json",
+      "frozen_sha256": "93e1c2518e8731a8c7e8c919da8126da0291f547561f86f7b24d2b353899f533"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_24_timing_lock.json": {
+      "sha256": "ef5e6fd6a52090d3e662cfea8cd2528869b2b15a0949ffb66a243e835efc57b8",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_24_timing_lock.json",
+      "frozen_sha256": "ef5e6fd6a52090d3e662cfea8cd2528869b2b15a0949ffb66a243e835efc57b8"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_36_timing_lock.json": {
+      "sha256": "4c6c028b2b8a59bfa22eb3d6f5d0ad50927ea6d0238e690e249dafc46551ae4e",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_36_timing_lock.json",
+      "frozen_sha256": "4c6c028b2b8a59bfa22eb3d6f5d0ad50927ea6d0238e690e249dafc46551ae4e"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_48_timing_lock.json": {
+      "sha256": "0c4703c1b88798d26500935b78b2e0ad8414ea00381b7b8503a00316724557a3",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_48_timing_lock.json",
+      "frozen_sha256": "0c4703c1b88798d26500935b78b2e0ad8414ea00381b7b8503a00316724557a3"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_60_timing_lock.json": {
+      "sha256": "db96e0108583140dd5514bf6005bdce715d33844707142f8e5ddb7a5decf81b2",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_60_timing_lock.json",
+      "frozen_sha256": "db96e0108583140dd5514bf6005bdce715d33844707142f8e5ddb7a5decf81b2"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_72_timing_lock.json": {
+      "sha256": "adf1334cd138ab10d0695aa7e4870a4b2aa506e2655b421cf90fb687483fc580",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_72_timing_lock.json",
+      "frozen_sha256": "adf1334cd138ab10d0695aa7e4870a4b2aa506e2655b421cf90fb687483fc580"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_84_timing_lock.json": {
+      "sha256": "d59a6ddb39f40df61b08d69355cc392bf2542ef84be34f3f1f3040089f0d53a1",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_84_timing_lock.json",
+      "frozen_sha256": "d59a6ddb39f40df61b08d69355cc392bf2542ef84be34f3f1f3040089f0d53a1"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_96_timing_lock.json": {
+      "sha256": "aa3fecce738cb6e08f49597983205fe4cf39d46c14f7d201fc16f1acd3e0a586",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_96_timing_lock.json",
+      "frozen_sha256": "aa3fecce738cb6e08f49597983205fe4cf39d46c14f7d201fc16f1acd3e0a586"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_begin.json": {
+      "sha256": "c7125331c273f133106b58baea96b339827d3f71c7fab3dab0afb591b6ca5c9e",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_begin.json",
+      "frozen_sha256": "c7125331c273f133106b58baea96b339827d3f71c7fab3dab0afb591b6ca5c9e"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_data.json": {
+      "sha256": "ec9e7a439ad89d54780131f63f879caaac529b8b129cfce592030cdee0742263",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_data.json",
+      "frozen_sha256": "ec9e7a439ad89d54780131f63f879caaac529b8b129cfce592030cdee0742263"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_done.json": {
+      "sha256": "a29d546c41ff48bc2ddb3d3c183c23343af6224547a0bb764fcaf65f18952dc3",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_done.json",
+      "frozen_sha256": "a29d546c41ff48bc2ddb3d3c183c23343af6224547a0bb764fcaf65f18952dc3"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_in_index.npz": {
+      "sha256": "f7e5407bedddfb28e340741da65071ac4c0c0a199f75e6ff5ea9eda35e920d32",
+      "kind": "selected-arrays",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_in.npz",
+      "frozen_sha256": "078fa4aec5108aca9a7c602ebad0ad4a98161d2d58e738be59a769f821980231"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_rows.jsonl": {
+      "sha256": "0b21bc27ed473826878816ecae622008a8d3f116d5cc984c57d02a2eb6f0a3b5",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/blind_rows.jsonl",
+      "frozen_sha256": "0b21bc27ed473826878816ecae622008a8d3f116d5cc984c57d02a2eb6f0a3b5"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_0_timing_lock.json": {
+      "sha256": "fbad3810939fb2278dcfa8bfa8735e7e74ac0a27e3b87ea8150fac8dd9da0d12",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_0_timing_lock.json",
+      "frozen_sha256": "fbad3810939fb2278dcfa8bfa8735e7e74ac0a27e3b87ea8150fac8dd9da0d12"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_iaea_hfp.csv": {
+      "sha256": "77a004ccca86d35193f50632ffea22dbc262269b960464d14091a49b30ce4076",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_iaea_hfp.csv",
+      "frozen_sha256": "77a004ccca86d35193f50632ffea22dbc262269b960464d14091a49b30ce4076"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_in_index.npz": {
+      "sha256": "d3162d61816912308cce515d20255964c3e088bc6e0a7df62dead13525cf2325",
+      "kind": "selected-arrays",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_in.npz",
+      "frozen_sha256": "10422fd6729f9bd45391179152017254cd37d7a910aa5516650ad3a1ea8482e4"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_rows.jsonl": {
+      "sha256": "576184478b77dd924a382e2605bbf92d8042bd9fba8d4ba74d4e9225e81be00e",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/canonical_rows.jsonl",
+      "frozen_sha256": "576184478b77dd924a382e2605bbf92d8042bd9fba8d4ba74d4e9225e81be00e"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_0_timing_lock.json": {
+      "sha256": "fe0febfdf39a8f4f4f51a88de5563898a6be2d8493d01e76d82910c1c5ff813f",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_0_timing_lock.json",
+      "frozen_sha256": "fe0febfdf39a8f4f4f51a88de5563898a6be2d8493d01e76d82910c1c5ff813f"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_108_timing_lock.json": {
+      "sha256": "e4d022e945d127855fef1f898130b4d7104fae87c078c75dfd9f2fc33b5d61c6",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_108_timing_lock.json",
+      "frozen_sha256": "e4d022e945d127855fef1f898130b4d7104fae87c078c75dfd9f2fc33b5d61c6"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_120_timing_lock.json": {
+      "sha256": "b6458b7c1dbf649d2e7522141d0052e7c1c212ca6e8a80bc726218440906c777",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_120_timing_lock.json",
+      "frozen_sha256": "b6458b7c1dbf649d2e7522141d0052e7c1c212ca6e8a80bc726218440906c777"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_12_timing_lock.json": {
+      "sha256": "28eab3183a7c9b9daac8734f3f58e3d62db6968901aff72f2c6d4bfa4bd8c040",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_12_timing_lock.json",
+      "frozen_sha256": "28eab3183a7c9b9daac8734f3f58e3d62db6968901aff72f2c6d4bfa4bd8c040"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_132_timing_lock.json": {
+      "sha256": "a543a6adba7b072ba4a849fd5f01d5ef65a9a43b95e263d7bd64fa9c405dd0c3",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_132_timing_lock.json",
+      "frozen_sha256": "a543a6adba7b072ba4a849fd5f01d5ef65a9a43b95e263d7bd64fa9c405dd0c3"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_24_timing_lock.json": {
+      "sha256": "8526e9a5d529a29c4f6e0f9438dce20a05f2767b1ac62592f680abbf31ab37ec",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_24_timing_lock.json",
+      "frozen_sha256": "8526e9a5d529a29c4f6e0f9438dce20a05f2767b1ac62592f680abbf31ab37ec"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_36_timing_lock.json": {
+      "sha256": "58fd65417c16cb3f7c4584d73a6540d0a961af870fd2f9ec5cddeeda64d43d10",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_36_timing_lock.json",
+      "frozen_sha256": "58fd65417c16cb3f7c4584d73a6540d0a961af870fd2f9ec5cddeeda64d43d10"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_48_timing_lock.json": {
+      "sha256": "de61f56a3c0f8b33767ad04d2c5ac6552999cdcec2b4e1e03067903609871d80",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_48_timing_lock.json",
+      "frozen_sha256": "de61f56a3c0f8b33767ad04d2c5ac6552999cdcec2b4e1e03067903609871d80"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_60_timing_lock.json": {
+      "sha256": "034718cd65ed05a1da963e0932f80af6149d08ea2b6b6142f03baabbe44957ff",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_60_timing_lock.json",
+      "frozen_sha256": "034718cd65ed05a1da963e0932f80af6149d08ea2b6b6142f03baabbe44957ff"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_72_timing_lock.json": {
+      "sha256": "0089016e036a8502cf6cba7dde08406c4f5fcb8b8ef33ace77ffbfd60d862f32",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_72_timing_lock.json",
+      "frozen_sha256": "0089016e036a8502cf6cba7dde08406c4f5fcb8b8ef33ace77ffbfd60d862f32"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_84_timing_lock.json": {
+      "sha256": "7ca3a8dd068e701b6a3cabbfa16a1033a7a68b30b72f514c194d046037f8244c",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_84_timing_lock.json",
+      "frozen_sha256": "7ca3a8dd068e701b6a3cabbfa16a1033a7a68b30b72f514c194d046037f8244c"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_96_timing_lock.json": {
+      "sha256": "7b615ea63b81e209c15c326dca0e28e66c650d178ee46ebb5f7c221fa5a657d0",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_96_timing_lock.json",
+      "frozen_sha256": "7b615ea63b81e209c15c326dca0e28e66c650d178ee46ebb5f7c221fa5a657d0"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_rows.jsonl": {
+      "sha256": "55e25bcbc7f34dc101df80cde6a1ff04ada443eeefccd86d56cabde7376d6346",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/cross_v3_rows.jsonl",
+      "frozen_sha256": "55e25bcbc7f34dc101df80cde6a1ff04ada443eeefccd86d56cabde7376d6346"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/dev.csv": {
+      "sha256": "b5724e962cdcf12f71561db5aeff5f89173baea0bbe0552c40cab352ab0e7262",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/dev.csv",
+      "frozen_sha256": "b5724e962cdcf12f71561db5aeff5f89173baea0bbe0552c40cab352ab0e7262"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/dev_checks.json": {
+      "sha256": "44603bba62986320a9b2be1a2628d484c2deb1621b55d9fd9897838b56dd94d7",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/dev_checks.json",
+      "frozen_sha256": "44603bba62986320a9b2be1a2628d484c2deb1621b55d9fd9897838b56dd94d7"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/freeze.json": {
+      "sha256": "50f3eb3b8cd12264c7a19080b3aa08fe85db134c5302b837ed01316ac0a687b3",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/freeze.json",
+      "frozen_sha256": "50f3eb3b8cd12264c7a19080b3aa08fe85db134c5302b837ed01316ac0a687b3"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_0.json": {
+      "sha256": "633b15e54d702dcc15f32b16c2771fec31bd511b8de03cfd43d5b3597b0c364d",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_0.json",
+      "frozen_sha256": "633b15e54d702dcc15f32b16c2771fec31bd511b8de03cfd43d5b3597b0c364d"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_1.json": {
+      "sha256": "7bd17570bc55fb4df987398ef77d3b80c2c18e0a99a2aa6056a03d1ec1fa66fb",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_1.json",
+      "frozen_sha256": "7bd17570bc55fb4df987398ef77d3b80c2c18e0a99a2aa6056a03d1ec1fa66fb"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_2.json": {
+      "sha256": "1f4a5999e5c4bfdfe5701c68e033903bb74bdeef3832dcbfab941f6a9a343d06",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/indices_2.json",
+      "frozen_sha256": "1f4a5999e5c4bfdfe5701c68e033903bb74bdeef3832dcbfab941f6a9a343d06"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/m1_head2head_gates.csv": {
+      "sha256": "8fe2207a40bdd83998b28926dc31e6968d44e6fb0350013d13f7abfc4c915854",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/m1_head2head_gates.csv",
+      "frozen_sha256": "8fe2207a40bdd83998b28926dc31e6968d44e6fb0350013d13f7abfc4c915854"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/m2_picard_rebased_speedup.csv": {
+      "sha256": "a1e2121b8ad0d3641f661ef67ffaaca1aa8df4d10a594a62aa2b6638b68b3409",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/m2_picard_rebased_speedup.csv",
+      "frozen_sha256": "a1e2121b8ad0d3641f661ef67ffaaca1aa8df4d10a594a62aa2b6638b68b3409"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/paired_bootstrap_ci.csv": {
+      "sha256": "4bc61c5c5726dcc402889d1559d626c67c62beb62cccd5808dd3142700a87cf0",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/paired_bootstrap_ci.csv",
+      "frozen_sha256": "4bc61c5c5726dcc402889d1559d626c67c62beb62cccd5808dd3142700a87cf0"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/posthoc_projection_ablation.csv": {
+      "sha256": "38122196caf257bfad997b92615727867368828a50a8874f93f1bb6519e7608b",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/posthoc_projection_ablation.csv",
+      "frozen_sha256": "38122196caf257bfad997b92615727867368828a50a8874f93f1bb6519e7608b"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/power_pairs.csv": {
+      "sha256": "ca9e7d64df0773f80ae4854cb3c3f5dd9e676cfd392effeb1c353fae45e8d9c4",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/power_pairs.csv",
+      "frozen_sha256": "ca9e7d64df0773f80ae4854cb3c3f5dd9e676cfd392effeb1c353fae45e8d9c4"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/release.json": {
+      "sha256": "7e346da06e58dc2a222e3166b492fd9c900eedb9c9ba2906b892b2c086c92a54",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/release.json",
+      "frozen_sha256": "7e346da06e58dc2a222e3166b492fd9c900eedb9c9ba2906b892b2c086c92a54"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/rom_pareto.csv": {
+      "sha256": "f0670c3f9e6014249a30e15cc22c53125ad48860b2db6b99a1080ca38c8f75ac",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/rom_pareto.csv",
+      "frozen_sha256": "f0670c3f9e6014249a30e15cc22c53125ad48860b2db6b99a1080ca38c8f75ac"
+    },
+    "data/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/trained.json": {
+      "sha256": "82ecb42dd767f7a0bac14199cc41c55649d63ed5d3e30ebeb4aaa7a5d7a6d16b",
+      "kind": "byte-identical",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/trained.json",
+      "frozen_sha256": "82ecb42dd767f7a0bac14199cc41c55649d63ed5d3e30ebeb4aaa7a5d7a6d16b"
+    },
+    "environment_spec.json": {
+      "sha256": "f52331e8b62316dad08c2fedb605460cddeb29e85c9c9aa07a384e06e76a117f",
+      "kind": "generated"
+    },
+    "evidence.py": {
+      "sha256": "0bbe2fb5467c8b3af6934f7b9f67462b8771deb9eff4f0937157d362e16ef084",
+      "kind": "generated"
+    },
+    "external_artifacts.json": {
+      "sha256": "089321e17bd568bfa0d546444642986a79a542e2bccb238b81550171488c50dc",
+      "kind": "generated"
+    },
+    "paper_claims.json": {
+      "sha256": "f42d370c5ca0d2598fa6d9dd4e84d997b2053d798b9f8344aa4f2a50e37b9e54",
+      "kind": "generated"
+    },
+    "primary_checks.py": {
+      "sha256": "3c4b72f9a500173b19288daf62fa08982edeb5b6a8da97eb6b949807485dbaa4",
+      "kind": "generated"
+    },
+    "requirements.txt": {
+      "sha256": "634236061ba635cdc8a0f889d678aec33a0287b961dee871c820424766996dbe",
+      "kind": "generated"
+    },
+    "source_extracts/JCP_BOOSTER_B1_B2_202612/linear.py": {
+      "sha256": "41b5fdbeeb0dc7a157a6870d2e123fa01ea0432adc04018f97ee4ce2177d19eb",
+      "kind": "source-extract",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/linear.py",
+      "frozen_sha256": "554f693008777db27d92e72aa56233b9407c56675aef8c58bd6bd64526419bd4"
+    },
+    "source_extracts/JCP_BOOSTER_B1_B2_202612/thermal.py": {
+      "sha256": "ef664d22772064efa85386cd74b5dca899e5cf9efda1d9f376e950cb5ae439be",
+      "kind": "source-extract",
+      "frozen_path": "JCP_BOOSTER_B1_B2_202612/thermal.py",
+      "frozen_sha256": "4ab9228c8f7bd66d015d48fee433ad38416da693ce6da2edb04d3f7dc230ab03"
+    },
+    "source_extracts/NRMO_EQ34_DIRECT/net.py": {
+      "sha256": "64e721e98e83519f0c7b3fcf594b09da4cd6092d49b339ec6d2c05ef72137a6c",
+      "kind": "source-extract",
+      "frozen_path": "NRMO_EQ34_DIRECT/net.py",
+      "frozen_sha256": "2ae28b98e6ad1a0da646d26a6ccaf86680eac8243f279d70a26582acd14e8d75"
+    },
+    "source_extracts/NRMO_EQ34_OPTIMIZED_V5/deploy.py": {
+      "sha256": "20e2fdcb29547b9f489978dfed067b1073f9e4fe4ad2e5386375830d3f1d7bc6",
+      "kind": "source-extract",
+      "frozen_path": "NRMO_EQ34_OPTIMIZED_V5/deploy.py",
+      "frozen_sha256": "d49f839b8a9ec7434d4a35128fe9c8e520d7927cbe5de25a8de9c38f96e204de"
+    },
+    "source_extracts/NRMO_EQ34_SHARED_FACE/net.py": {
+      "sha256": "f60fe1bdd42fe505cff928e2ab48687334933cbcc08a9cdf3ef6c4e01be5852b",
+      "kind": "source-extract",
+      "frozen_path": "NRMO_EQ34_SHARED_FACE/net.py",
+      "frozen_sha256": "ed49df51645b8528debd1710f46cbe598e57e70973cb4b28f8e3c3dd5d757a16"
+    },
+    "source_extracts/NRMO_EQ34_THERMAL_CLOSURE/net.py": {
+      "sha256": "051e5be772a8460b91d5b841681a8680b2c750c30b1aef1e96adaef5edfdc3ac",
+      "kind": "source-extract",
+      "frozen_path": "NRMO_EQ34_THERMAL_CLOSURE/net.py",
+      "frozen_sha256": "80510406a241685992c8ee0276e03ab28ffe4ccf78e2a9ee9213802753c60272"
+    },
+    "source_extracts/NRMO_EQ34_VS_STANDARD_FNO/core.py": {
+      "sha256": "ee53dd4b6e770cc7b63b76f17d2dc01fd0b876ea5875e36d6c9a166bd8d9cb62",
+      "kind": "source-extract",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/core.py",
+      "frozen_sha256": "0beadd46cd83f72242328b0d0d1b188a8caab05a1426ef525eda11d5ff9eacc9"
+    },
+    "source_extracts/NRMO_EQ34_VS_STANDARD_FNO/model.py": {
+      "sha256": "e0feb04f3cd2f92684af6f4472c03a1073d76ce9af70f53b30fc5c81586d4fce",
+      "kind": "source-extract",
+      "frozen_path": "NRMO_EQ34_VS_STANDARD_FNO/model.py",
+      "frozen_sha256": "3137da453037bf2c8846b53c4b75c22da9274d26137cae0ec16d8a45a57cdaee"
+    },
+    "source_extracts/THERMAL_EQUILIBRIUM_FNO_V1/physics.py": {
+      "sha256": "61613ef5a86e8af64d52054737044e9e03ede6b0292322f5e31c2bec7d3aafb2",
+      "kind": "source-extract",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V1/physics.py",
+      "frozen_sha256": "6de396207807d595539129785468747efb797d31ef4ebd443b9158d11230fd06"
+    },
+    "source_extracts/THERMAL_EQUILIBRIUM_FNO_V3/fit.py": {
+      "sha256": "56bfd860338c975469b0d989996ab60c1f601138e93d3bef464a879824ba98c1",
+      "kind": "source-extract",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/fit.py",
+      "frozen_sha256": "0957c1cf1448ec0b3c82afec92e100a98556d159d481757370a8c8f2a98445cd"
+    },
+    "source_extracts/THERMAL_EQUILIBRIUM_FNO_V3/phase.py": {
+      "sha256": "974860f623b0bd56d69c0a65f19e400ac4943e1e895aaf8e10583ca0792884d0",
+      "kind": "source-extract",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V3/phase.py",
+      "frozen_sha256": "3a1b0f761629d0c37f72eb59a1a32cea75087becf78a8e4a292a16f22e6afb07"
+    },
+    "source_extracts/THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/strict_solver.py": {
+      "sha256": "d987fbc61a8936b5e78692b6850663af526b5d6a3c1deeea1788facde91d8221",
+      "kind": "source-extract",
+      "frozen_path": "THERMAL_EQUILIBRIUM_FNO_V4_HEAD2HEAD/strict_solver.py",
+      "frozen_sha256": "dfc43324bfdea58defedef18bb6d7be6df27e29be71919050dcb2662c7603f7a"
+    },
+    "tables/table_b1_ablation.tex": {
+      "sha256": "b6bed7f4e3f13a6d78174ffd4279b9b219d3d5bf394bfe088c5b5f186a50c499",
+      "kind": "generated"
+    },
+    "tables/table_b2_linear.tex": {
+      "sha256": "d2d1ea34fa9399c1d77d1fa96c7daebe0a337ba029b7a3879fbc0ea477b69e0f",
+      "kind": "generated"
+    },
+    "tables/table_b2_thermal.tex": {
+      "sha256": "172fa102bc90a10ef4099da7ebd57968f018f833e86dde01d6d9105809c80ae0",
+      "kind": "generated"
+    },
+    "tables/table_feedback.tex": {
+      "sha256": "55a353189350c7cc7ccd6ddc0074ca70aba594da4b0f88fdcf23149f8854f33b",
+      "kind": "generated"
+    },
+    "tables/table_linear.tex": {
+      "sha256": "4be629b46724a5cf1613770a1e81bba029cd18319c4a639255467ba870dc08bb",
+      "kind": "generated"
+    },
+    "tables/table_nominal.tex": {
+      "sha256": "6e20acf0e0c53bf2aa195ccd8ea2fc38e1f6a615bb0adb4d2feb9006f0c161e9",
+      "kind": "generated"
+    },
+    "tables/table_protocol.tex": {
+      "sha256": "0a0e6906aead872b6cfe06812a3f93c8cdce2a3c9f5af51d8f562a8791c8b7de",
+      "kind": "generated"
+    },
+    "tables/table_solver.tex": {
+      "sha256": "4b312dd7b5c938d36afa6d150f6a8bb75ae42c320c4c24f72d637ac35b801228",
+      "kind": "generated"
+    },
+    "tables/table_v5_accuracy.tex": {
+      "sha256": "099dffd6484567fa719ff0fbec34f6db83cc4f0264051845c2107d2fbbd9f43b",
+      "kind": "generated"
+    },
+    "tables/table_v5_deployment.tex": {
+      "sha256": "084fa4e105f0e647091918a0e4211a421a057f53afc53f8bededa90da11fa8e4",
+      "kind": "generated"
+    },
+    "v5_audit.py": {
+      "sha256": "165fee7675f64db3218ccb4a9a1815d131dbb3a94b8a0c3c5540372f6e723c29",
+      "kind": "generated"
+    },
+    "v5_evidence.py": {
+      "sha256": "f1e5dfbdf451cf84c5cdf1affa838b4336506c46e5854463d11a3bf099358818",
+      "kind": "generated"
+    },
+    "verify_invariants_and_tables.py": {
+      "sha256": "5128982b1e6da711cb92557dff2aef90e346a692f9406c86aa54fe283afa9165",
+      "kind": "generated"
+    }
+  },
+  "privacy": "Machine-specific process dumps and internal reviews are excluded.",
+  "note": "Source-extracts and selected arrays are derived views; their original and payload digests differ."
+}
